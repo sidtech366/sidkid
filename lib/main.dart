@@ -17,6 +17,7 @@ class SidKidsApp extends StatelessWidget {
   Widget build(BuildContext context) {
     final base = ThemeData(
       useMaterial3: true,
+      fontFamily: GoogleFonts.baloo2().fontFamily,
       colorSchemeSeed: const Color(0xFF7C4DFF),
       scaffoldBackgroundColor: const Color(0xFFFFF8F0),
     );
@@ -24,7 +25,6 @@ class SidKidsApp extends StatelessWidget {
       title: 'SidKids',
       debugShowCheckedModeBanner: false,
       theme: base.copyWith(
-        textTheme: GoogleFonts.baloo2TextTheme(base.textTheme),
         appBarTheme: const AppBarTheme(
           backgroundColor: Colors.transparent,
           surfaceTintColor: Colors.transparent,
