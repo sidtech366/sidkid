@@ -1,0 +1,64 @@
+{
+ "title": "English",
+ "lessons": [
+  {
+   "id": "young",
+   "type": "quiz",
+   "title": "Animals and their young ones",
+   "emoji": "🐣",
+   "lang": "en-IN",
+   "items": [
+    {
+     "q": "Young one of a cow?",
+     "options": [
+      "Puppy",
+      "Calf",
+      "Kitten"
+     ],
+     "answer": 1,
+     "emoji": "🐄"
+    },
+    {
+     "q": "Young one of a dog?",
+     "options": [
+      "Puppy",
+      "Cub",
+      "Lamb"
+     ],
+     "answer": 0,
+     "emoji": "🐶"
+    },
+    {
+     "q": "Young one of a cat?",
+     "options": [
+      "Calf",
+      "Chick",
+      "Kitten"
+     ],
+     "answer": 2,
+     "emoji": "🐱"
+    },
+    {
+     "q": "Young one of a lion?",
+     "options": [
+      "Cub",
+      "Kid",
+      "Foal"
+     ],
+     "answer": 0,
+     "emoji": "🦁"
+    },
+    {
+     "q": "Young one of a hen?",
+     "options": [
+      "Duckling",
+      "Chick",
+      "Piglet"
+     ],
+     "answer": 1,
+     "emoji": "🐔"
+    }
+   ]
+  }
+ ]
+}

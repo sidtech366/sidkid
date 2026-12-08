@@ -1,0 +1,138 @@
+{
+ "title": "गणित",
+ "lessons": [
+  {
+   "id": "count10",
+   "type": "cards",
+   "title": "1 से 10 गिनती",
+   "emoji": "🔢",
+   "lang": "hi-IN",
+   "items": [
+    {
+     "big": "1",
+     "word": "एक • One",
+     "emoji": "🍎",
+     "speak": "एक, One"
+    },
+    {
+     "big": "2",
+     "word": "दो • Two",
+     "emoji": "🍌🍌",
+     "speak": "दो, Two"
+    },
+    {
+     "big": "3",
+     "word": "तीन • Three",
+     "emoji": "🍊🍊🍊",
+     "speak": "तीन, Three"
+    },
+    {
+     "big": "4",
+     "word": "चार • Four",
+     "emoji": "🍓🍓🍓🍓",
+     "speak": "चार, Four"
+    },
+    {
+     "big": "5",
+     "word": "पाँच • Five",
+     "emoji": "🍇🍇🍇🍇🍇",
+     "speak": "पाँच, Five"
+    },
+    {
+     "big": "6",
+     "word": "छह • Six",
+     "emoji": "🥕🥕🥕🥕🥕🥕",
+     "speak": "छह, Six"
+    },
+    {
+     "big": "7",
+     "word": "सात • Seven",
+     "emoji": "🎈🎈🎈🎈🎈🎈🎈",
+     "speak": "सात, Seven"
+    },
+    {
+     "big": "8",
+     "word": "आठ • Eight",
+     "emoji": "⭐⭐⭐⭐⭐⭐⭐⭐",
+     "speak": "आठ, Eight"
+    },
+    {
+     "big": "9",
+     "word": "नौ • Nine",
+     "emoji": "🐥🐥🐥🐥🐥🐥🐥🐥🐥",
+     "speak": "नौ, Nine"
+    },
+    {
+     "big": "10",
+     "word": "दस • Ten",
+     "emoji": "🌸🌸🌸🌸🌸🌸🌸🌸🌸🌸",
+     "speak": "दस, Ten"
+    }
+   ]
+  },
+  {
+   "id": "count-quiz",
+   "type": "quiz",
+   "title": "गिनो कितने हैं?",
+   "emoji": "🎯",
+   "lang": "hi-IN",
+   "items": [
+    {
+     "q": "कितने सेब हैं?",
+     "options": [
+      "2",
+      "3",
+      "4",
+      "5"
+     ],
+     "answer": 1,
+     "emoji": "🍎🍎🍎"
+    },
+    {
+     "q": "कितनी बतख हैं?",
+     "options": [
+      "5",
+      "4",
+      "6",
+      "3"
+     ],
+     "answer": 0,
+     "emoji": "🦆🦆🦆🦆🦆"
+    },
+    {
+     "q": "कितने सितारे हैं?",
+     "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+     ],
+     "answer": 1,
+     "emoji": "⭐⭐"
+    },
+    {
+     "q": "कितनी मछलियाँ हैं?",
+     "options": [
+      "6",
+      "8",
+      "7",
+      "9"
+     ],
+     "answer": 2,
+     "emoji": "🐟🐟🐟🐟🐟🐟🐟"
+    },
+    {
+     "q": "कितने गुब्बारे हैं?",
+     "options": [
+      "4",
+      "3",
+      "5",
+      "2"
+     ],
+     "answer": 0,
+     "emoji": "🎈🎈🎈🎈"
+    }
+   ]
+  }
+ ]
+}

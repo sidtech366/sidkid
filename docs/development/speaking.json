@@ -1,0 +1,178 @@
+{
+ "title": "बोलना सीखो",
+ "lessons": [
+  {
+   "id": "intro",
+   "type": "cards",
+   "title": "अपना परिचय दो",
+   "emoji": "🙋",
+   "lang": "hi-IN",
+   "items": [
+    {
+     "big": "Hello!",
+     "text": "My name is ______.",
+     "emoji": "👋",
+     "speak": "Hello! My name is ...",
+     "say_after": true,
+     "lang": "en-IN"
+    },
+    {
+     "text": "I am ___ years old.",
+     "emoji": "🎂",
+     "speak": "I am five years old.",
+     "say_after": true,
+     "lang": "en-IN"
+    },
+    {
+     "text": "I study in class ___.",
+     "emoji": "🏫",
+     "speak": "I study in class one.",
+     "say_after": true,
+     "lang": "en-IN"
+    },
+    {
+     "text": "My favourite colour is ___.",
+     "emoji": "🎨",
+     "speak": "My favourite colour is blue.",
+     "say_after": true,
+     "lang": "en-IN"
+    },
+    {
+     "text": "Nice to meet you!",
+     "emoji": "🤝",
+     "speak": "Nice to meet you!",
+     "say_after": true,
+     "lang": "en-IN"
+    }
+   ]
+  },
+  {
+   "id": "magic",
+   "type": "cards",
+   "title": "जादुई शब्द",
+   "emoji": "✨",
+   "lang": "hi-IN",
+   "items": [
+    {
+     "big": "Please",
+     "word": "कृपया",
+     "emoji": "🙏",
+     "speak": "Please",
+     "say_after": true,
+     "lang": "en-IN"
+    },
+    {
+     "big": "Thank you",
+     "word": "धन्यवाद",
+     "emoji": "😊",
+     "speak": "Thank you",
+     "say_after": true,
+     "lang": "en-IN"
+    },
+    {
+     "big": "Sorry",
+     "word": "माफ़ कीजिए",
+     "emoji": "🥺",
+     "speak": "Sorry",
+     "say_after": true,
+     "lang": "en-IN"
+    },
+    {
+     "big": "Excuse me",
+     "word": "क्षमा करें",
+     "emoji": "✋",
+     "speak": "Excuse me",
+     "say_after": true,
+     "lang": "en-IN"
+    },
+    {
+     "big": "Welcome",
+     "word": "स्वागत है",
+     "emoji": "🤗",
+     "speak": "Welcome",
+     "say_after": true,
+     "lang": "en-IN"
+    }
+   ]
+  },
+  {
+   "id": "daily",
+   "type": "cards",
+   "title": "रोज़ के वाक्य",
+   "emoji": "💬",
+   "lang": "hi-IN",
+   "items": [
+    {
+     "big": "Good morning",
+     "word": "सुप्रभात",
+     "emoji": "🌅",
+     "speak": "Good morning",
+     "say_after": true,
+     "lang": "en-IN"
+    },
+    {
+     "text": "May I come in?",
+     "word": "क्या मैं अंदर आ सकता/सकती हूँ?",
+     "emoji": "🚪",
+     "speak": "May I come in?",
+     "say_after": true,
+     "lang": "en-IN"
+    },
+    {
+     "text": "May I drink water?",
+     "word": "क्या मैं पानी पी सकता/सकती हूँ?",
+     "emoji": "💧",
+     "speak": "May I drink water?",
+     "say_after": true,
+     "lang": "en-IN"
+    },
+    {
+     "text": "Please help me.",
+     "word": "मेरी मदद करो।",
+     "emoji": "🙏",
+     "speak": "Please help me.",
+     "say_after": true,
+     "lang": "en-IN"
+    },
+    {
+     "big": "Good night",
+     "word": "शुभ रात्रि",
+     "emoji": "🌙",
+     "speak": "Good night",
+     "say_after": true,
+     "lang": "en-IN"
+    }
+   ]
+  },
+  {
+   "id": "show-tell",
+   "type": "activity",
+   "title": "Show and Tell",
+   "emoji": "🧸",
+   "intro": "अपना पसंदीदा खिलौना दिखाओ और उसके बारे में बोलो!",
+   "steps": [
+    {
+     "text": "अपना पसंदीदा खिलौना या चीज़ लाओ",
+     "emoji": "🧸"
+    },
+    {
+     "text": "बोलो: This is my ___.",
+     "emoji": "🗣️"
+    },
+    {
+     "text": "बताओ उसका रंग क्या है: It is ___ in colour.",
+     "emoji": "🎨"
+    },
+    {
+     "text": "बताओ तुम्हें वह क्यों पसंद है: I like it because ___.",
+     "emoji": "❤️"
+    },
+    {
+     "text": "सबको Thank you बोलो!",
+     "emoji": "🙏"
+    }
+   ],
+   "note": "बच्चे को बीच में न टोकें, बोलने का पूरा मौका दें और ताली बजाकर हौसला बढ़ाएँ।"
+  }
+ ]
+}

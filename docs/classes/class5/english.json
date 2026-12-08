@@ -1,0 +1,59 @@
+{
+ "title": "English",
+ "lessons": [
+  {
+   "id": "tense",
+   "type": "quiz",
+   "title": "Tenses",
+   "emoji": "⏳",
+   "lang": "en-IN",
+   "items": [
+    {
+     "q": "Yesterday I ___ to school.",
+     "options": [
+      "go",
+      "went",
+      "going"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "She ___ a book now.",
+     "options": [
+      "is reading",
+      "read",
+      "reads yesterday"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Tomorrow we ___ play.",
+     "options": [
+      "will",
+      "did",
+      "was"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "He ___ football every day.",
+     "options": [
+      "play",
+      "plays",
+      "played tomorrow"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "They ___ dinner last night.",
+     "options": [
+      "eat",
+      "eats",
+      "ate"
+     ],
+     "answer": 2
+    }
+   ]
+  }
+ ]
+}

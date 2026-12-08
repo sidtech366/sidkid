@@ -1,0 +1,16 @@
+{
+ "ads": {
+  "enabled": true,
+  "banner_id": "ca-app-pub-3940256099942544/6300978111",
+  "interstitial_id": "ca-app-pub-3940256099942544/1033173712",
+  "interstitial_every": 3
+ },
+ "share_url": "https://github.com/sidtech366/sidkid/releases/latest/download/sidkid.apk",
+ "company": {
+  "name": "SidTech 366",
+  "ceo": "Akshay Anand (अक्षय आनंद)",
+  "phone": "7069492135",
+  "email": "sidtech366@gmail.com",
+  "website": "https://sidtech366.vercel.app"
+ }
+}

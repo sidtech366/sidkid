@@ -1,0 +1,245 @@
+{
+ "title": "English",
+ "lessons": [
+  {
+   "id": "abc",
+   "type": "cards",
+   "title": "A to Z",
+   "emoji": "🔤",
+   "lang": "en-IN",
+   "items": [
+    {
+     "big": "Aa",
+     "word": "Apple",
+     "emoji": "🍎",
+     "speak": "A for Apple"
+    },
+    {
+     "big": "Bb",
+     "word": "Ball",
+     "emoji": "⚽",
+     "speak": "B for Ball"
+    },
+    {
+     "big": "Cc",
+     "word": "Cat",
+     "emoji": "🐱",
+     "speak": "C for Cat"
+    },
+    {
+     "big": "Dd",
+     "word": "Dog",
+     "emoji": "🐶",
+     "speak": "D for Dog"
+    },
+    {
+     "big": "Ee",
+     "word": "Elephant",
+     "emoji": "🐘",
+     "speak": "E for Elephant"
+    },
+    {
+     "big": "Ff",
+     "word": "Fish",
+     "emoji": "🐟",
+     "speak": "F for Fish"
+    },
+    {
+     "big": "Gg",
+     "word": "Grapes",
+     "emoji": "🍇",
+     "speak": "G for Grapes"
+    },
+    {
+     "big": "Hh",
+     "word": "Hat",
+     "emoji": "🎩",
+     "speak": "H for Hat"
+    },
+    {
+     "big": "Ii",
+     "word": "Ice cream",
+     "emoji": "🍦",
+     "speak": "I for Ice cream"
+    },
+    {
+     "big": "Jj",
+     "word": "Jeep",
+     "emoji": "🚙",
+     "speak": "J for Jeep"
+    },
+    {
+     "big": "Kk",
+     "word": "Kite",
+     "emoji": "🪁",
+     "speak": "K for Kite"
+    },
+    {
+     "big": "Ll",
+     "word": "Lion",
+     "emoji": "🦁",
+     "speak": "L for Lion"
+    },
+    {
+     "big": "Mm",
+     "word": "Monkey",
+     "emoji": "🐒",
+     "speak": "M for Monkey"
+    },
+    {
+     "big": "Nn",
+     "word": "Nose",
+     "emoji": "👃",
+     "speak": "N for Nose"
+    },
+    {
+     "big": "Oo",
+     "word": "Orange",
+     "emoji": "🍊",
+     "speak": "O for Orange"
+    },
+    {
+     "big": "Pp",
+     "word": "Parrot",
+     "emoji": "🦜",
+     "speak": "P for Parrot"
+    },
+    {
+     "big": "Qq",
+     "word": "Queen",
+     "emoji": "👸",
+     "speak": "Q for Queen"
+    },
+    {
+     "big": "Rr",
+     "word": "Rabbit",
+     "emoji": "🐰",
+     "speak": "R for Rabbit"
+    },
+    {
+     "big": "Ss",
+     "word": "Sun",
+     "emoji": "☀️",
+     "speak": "S for Sun"
+    },
+    {
+     "big": "Tt",
+     "word": "Tiger",
+     "emoji": "🐯",
+     "speak": "T for Tiger"
+    },
+    {
+     "big": "Uu",
+     "word": "Umbrella",
+     "emoji": "☂️",
+     "speak": "U for Umbrella"
+    },
+    {
+     "big": "Vv",
+     "word": "Van",
+     "emoji": "🚐",
+     "speak": "V for Van"
+    },
+    {
+     "big": "Ww",
+     "word": "Watch",
+     "emoji": "⌚",
+     "speak": "W for Watch"
+    },
+    {
+     "big": "Xx",
+     "word": "Xylophone",
+     "emoji": "🎹",
+     "speak": "X for Xylophone"
+    },
+    {
+     "big": "Yy",
+     "word": "Yo-yo",
+     "emoji": "🪀",
+     "speak": "Y for Yo-yo"
+    },
+    {
+     "big": "Zz",
+     "word": "Zebra",
+     "emoji": "🦓",
+     "speak": "Z for Zebra"
+    }
+   ]
+  },
+  {
+   "id": "abc-quiz",
+   "type": "quiz",
+   "title": "Which letter?",
+   "emoji": "🎯",
+   "lang": "en-IN",
+   "items": [
+    {
+     "q": "Ball starts with?",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "answer": 1,
+     "emoji": "⚽"
+    },
+    {
+     "q": "Cat starts with?",
+     "options": [
+      "K",
+      "S",
+      "C",
+      "G"
+     ],
+     "answer": 2,
+     "emoji": "🐱"
+    },
+    {
+     "q": "Lion starts with?",
+     "options": [
+      "L",
+      "I",
+      "N",
+      "T"
+     ],
+     "answer": 0,
+     "emoji": "🦁"
+    },
+    {
+     "q": "Sun starts with?",
+     "options": [
+      "Z",
+      "S",
+      "C",
+      "U"
+     ],
+     "answer": 1,
+     "emoji": "☀️"
+    },
+    {
+     "q": "Zebra starts with?",
+     "options": [
+      "X",
+      "S",
+      "Z",
+      "E"
+     ],
+     "answer": 2,
+     "emoji": "🦓"
+    },
+    {
+     "q": "Fish starts with?",
+     "options": [
+      "F",
+      "P",
+      "V",
+      "H"
+     ],
+     "answer": 0,
+     "emoji": "🐟"
+    }
+   ]
+  }
+ ]
+}

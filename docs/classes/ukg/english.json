@@ -1,0 +1,169 @@
+{
+ "title": "English",
+ "lessons": [
+  {
+   "id": "opposites",
+   "type": "cards",
+   "title": "Opposites",
+   "emoji": "↔️",
+   "lang": "en-IN",
+   "items": [
+    {
+     "big": "Big ↔ Small",
+     "emoji": "🐘  🐭",
+     "speak": "Big, opposite is Small"
+    },
+    {
+     "big": "Hot ↔ Cold",
+     "emoji": "☀️  ❄️",
+     "speak": "Hot, opposite is Cold"
+    },
+    {
+     "big": "Up ↔ Down",
+     "emoji": "⬆️  ⬇️",
+     "speak": "Up, opposite is Down"
+    },
+    {
+     "big": "Happy ↔ Sad",
+     "emoji": "😀  😢",
+     "speak": "Happy, opposite is Sad"
+    },
+    {
+     "big": "Day ↔ Night",
+     "emoji": "🌞  🌙",
+     "speak": "Day, opposite is Night"
+    },
+    {
+     "big": "Fast ↔ Slow",
+     "emoji": "🐇  🐢",
+     "speak": "Fast, opposite is Slow"
+    },
+    {
+     "big": "Open ↔ Close",
+     "emoji": "📖  📕",
+     "speak": "Open, opposite is Close"
+    },
+    {
+     "big": "Tall ↔ Short",
+     "emoji": "🦒  🐧",
+     "speak": "Tall, opposite is Short"
+    }
+   ]
+  },
+  {
+   "id": "days",
+   "type": "cards",
+   "title": "Days of the Week",
+   "emoji": "📅",
+   "lang": "en-IN",
+   "items": [
+    {
+     "big": "Sunday",
+     "word": "रविवार",
+     "emoji": "📅",
+     "speak": "Sunday"
+    },
+    {
+     "big": "Monday",
+     "word": "सोमवार",
+     "emoji": "📅",
+     "speak": "Monday"
+    },
+    {
+     "big": "Tuesday",
+     "word": "मंगलवार",
+     "emoji": "📅",
+     "speak": "Tuesday"
+    },
+    {
+     "big": "Wednesday",
+     "word": "बुधवार",
+     "emoji": "📅",
+     "speak": "Wednesday"
+    },
+    {
+     "big": "Thursday",
+     "word": "गुरुवार",
+     "emoji": "📅",
+     "speak": "Thursday"
+    },
+    {
+     "big": "Friday",
+     "word": "शुक्रवार",
+     "emoji": "📅",
+     "speak": "Friday"
+    },
+    {
+     "big": "Saturday",
+     "word": "शनिवार",
+     "emoji": "📅",
+     "speak": "Saturday"
+    }
+   ]
+  },
+  {
+   "id": "opp-quiz",
+   "type": "quiz",
+   "title": "Find the opposite",
+   "emoji": "🎯",
+   "lang": "en-IN",
+   "items": [
+    {
+     "q": "Opposite of Hot?",
+     "options": [
+      "Warm",
+      "Cold",
+      "Sun",
+      "Fire"
+     ],
+     "answer": 1,
+     "emoji": "☀️"
+    },
+    {
+     "q": "Opposite of Big?",
+     "options": [
+      "Small",
+      "Tall",
+      "Fat",
+      "Long"
+     ],
+     "answer": 0,
+     "emoji": "🐘"
+    },
+    {
+     "q": "Opposite of Day?",
+     "options": [
+      "Sun",
+      "Morning",
+      "Night",
+      "Light"
+     ],
+     "answer": 2,
+     "emoji": "🌞"
+    },
+    {
+     "q": "Which day comes after Monday?",
+     "options": [
+      "Sunday",
+      "Tuesday",
+      "Friday",
+      "Thursday"
+     ],
+     "answer": 1,
+     "emoji": "📅"
+    },
+    {
+     "q": "Opposite of Happy?",
+     "options": [
+      "Sad",
+      "Good",
+      "Glad",
+      "Funny"
+     ],
+     "answer": 0,
+     "emoji": "😀"
+    }
+   ]
+  }
+ ]
+}

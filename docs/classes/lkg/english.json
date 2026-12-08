@@ -1,0 +1,168 @@
+{
+ "title": "English",
+ "lessons": [
+  {
+   "id": "words3",
+   "type": "cards",
+   "title": "3-letter words",
+   "emoji": "📖",
+   "lang": "en-IN",
+   "items": [
+    {
+     "big": "cat",
+     "word": "बिल्ली",
+     "emoji": "🐱",
+     "speak": "C A T, cat"
+    },
+    {
+     "big": "bat",
+     "word": "चमगादड़",
+     "emoji": "🦇",
+     "speak": "B A T, bat"
+    },
+    {
+     "big": "hat",
+     "word": "टोपी",
+     "emoji": "🎩",
+     "speak": "H A T, hat"
+    },
+    {
+     "big": "rat",
+     "word": "चूहा",
+     "emoji": "🐀",
+     "speak": "R A T, rat"
+    },
+    {
+     "big": "pen",
+     "word": "पेन",
+     "emoji": "🖊️",
+     "speak": "P E N, pen"
+    },
+    {
+     "big": "hen",
+     "word": "मुर्गी",
+     "emoji": "🐔",
+     "speak": "H E N, hen"
+    },
+    {
+     "big": "ten",
+     "word": "दस",
+     "emoji": "🔟",
+     "speak": "T E N, ten"
+    },
+    {
+     "big": "sun",
+     "word": "सूरज",
+     "emoji": "☀️",
+     "speak": "S U N, sun"
+    },
+    {
+     "big": "bus",
+     "word": "बस",
+     "emoji": "🚌",
+     "speak": "B U S, bus"
+    },
+    {
+     "big": "cup",
+     "word": "कप",
+     "emoji": "☕",
+     "speak": "C U P, cup"
+    },
+    {
+     "big": "pig",
+     "word": "सूअर",
+     "emoji": "🐷",
+     "speak": "P I G, pig"
+    },
+    {
+     "big": "box",
+     "word": "डिब्बा",
+     "emoji": "📦",
+     "speak": "B O X, box"
+    },
+    {
+     "big": "egg",
+     "word": "अंडा",
+     "emoji": "🥚",
+     "speak": "E G G, egg"
+    },
+    {
+     "big": "fan",
+     "word": "पंखा",
+     "emoji": "🌀",
+     "speak": "F A N, fan"
+    },
+    {
+     "big": "bed",
+     "word": "बिस्तर",
+     "emoji": "🛏️",
+     "speak": "B E D, bed"
+    }
+   ]
+  },
+  {
+   "id": "words3-quiz",
+   "type": "quiz",
+   "title": "Pick the right word",
+   "emoji": "🎯",
+   "lang": "en-IN",
+   "items": [
+    {
+     "q": "What is this?",
+     "options": [
+      "cat",
+      "cup",
+      "cap",
+      "cot"
+     ],
+     "answer": 0,
+     "emoji": "🐱"
+    },
+    {
+     "q": "What is this?",
+     "options": [
+      "hen",
+      "pen",
+      "ten",
+      "men"
+     ],
+     "answer": 1,
+     "emoji": "🖊️"
+    },
+    {
+     "q": "What is this?",
+     "options": [
+      "bus",
+      "sun",
+      "bun",
+      "fun"
+     ],
+     "answer": 1,
+     "emoji": "☀️"
+    },
+    {
+     "q": "What is this?",
+     "options": [
+      "big",
+      "pin",
+      "pig",
+      "peg"
+     ],
+     "answer": 2,
+     "emoji": "🐷"
+    },
+    {
+     "q": "What is this?",
+     "options": [
+      "box",
+      "fox",
+      "bat",
+      "bed"
+     ],
+     "answer": 3,
+     "emoji": "🛏️"
+    }
+   ]
+  }
+ ]
+}

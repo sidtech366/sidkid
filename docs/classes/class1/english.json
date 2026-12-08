@@ -1,0 +1,119 @@
+{
+ "title": "English",
+ "lessons": [
+  {
+   "id": "family",
+   "type": "cards",
+   "title": "My Family",
+   "emoji": "👨‍👩‍👧",
+   "lang": "en-IN",
+   "items": [
+    {
+     "big": "Father",
+     "word": "पिता",
+     "emoji": "👨",
+     "speak": "Father"
+    },
+    {
+     "big": "Mother",
+     "word": "माता",
+     "emoji": "👩",
+     "speak": "Mother"
+    },
+    {
+     "big": "Brother",
+     "word": "भाई",
+     "emoji": "👦",
+     "speak": "Brother"
+    },
+    {
+     "big": "Sister",
+     "word": "बहन",
+     "emoji": "👧",
+     "speak": "Sister"
+    },
+    {
+     "big": "Grandfather",
+     "word": "दादा / नाना",
+     "emoji": "👴",
+     "speak": "Grandfather"
+    },
+    {
+     "big": "Grandmother",
+     "word": "दादी / नानी",
+     "emoji": "👵",
+     "speak": "Grandmother"
+    },
+    {
+     "big": "Baby",
+     "word": "बच्चा",
+     "emoji": "👶",
+     "speak": "Baby"
+    }
+   ]
+  },
+  {
+   "id": "a-an",
+   "type": "quiz",
+   "title": "A or An?",
+   "emoji": "🎯",
+   "lang": "en-IN",
+   "items": [
+    {
+     "q": "___ apple",
+     "options": [
+      "a",
+      "an"
+     ],
+     "answer": 1,
+     "emoji": "🍎"
+    },
+    {
+     "q": "___ ball",
+     "options": [
+      "a",
+      "an"
+     ],
+     "answer": 0,
+     "emoji": "⚽"
+    },
+    {
+     "q": "___ egg",
+     "options": [
+      "a",
+      "an"
+     ],
+     "answer": 1,
+     "emoji": "🥚"
+    },
+    {
+     "q": "___ cat",
+     "options": [
+      "a",
+      "an"
+     ],
+     "answer": 0,
+     "emoji": "🐱"
+    },
+    {
+     "q": "___ umbrella",
+     "options": [
+      "a",
+      "an"
+     ],
+     "answer": 1,
+     "emoji": "☂️"
+    },
+    {
+     "q": "___ owl",
+     "options": [
+      "a",
+      "an"
+     ],
+     "answer": 1,
+     "emoji": "🦉"
+    }
+   ]
+  }
+ ]
+}

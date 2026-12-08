@@ -1,0 +1,356 @@
+{
+ "version": 1,
+ "notice": "",
+ "classes": [
+  {
+   "id": "nursery",
+   "name": "नर्सरी",
+   "sub": "Nursery",
+   "emoji": "🧸",
+   "color": "#FF8A65",
+   "subjects": [
+    {
+     "id": "hindi",
+     "name": "हिंदी",
+     "emoji": "🅰️",
+     "file": "classes/nursery/hindi.json",
+     "color": "#FF7043",
+     "sub": "स्वर"
+    },
+    {
+     "id": "english",
+     "name": "English",
+     "emoji": "🔤",
+     "file": "classes/nursery/english.json",
+     "color": "#42A5F5",
+     "sub": "A to Z"
+    },
+    {
+     "id": "maths",
+     "name": "गणित",
+     "emoji": "🔢",
+     "file": "classes/nursery/maths.json",
+     "color": "#66BB6A",
+     "sub": "1 से 10"
+    },
+    {
+     "id": "general",
+     "name": "रंग और आकार",
+     "emoji": "🎨",
+     "file": "classes/nursery/general.json",
+     "color": "#AB47BC",
+     "sub": "Colours & Shapes"
+    }
+   ]
+  },
+  {
+   "id": "lkg",
+   "name": "LKG",
+   "sub": "Lower KG",
+   "emoji": "🎈",
+   "color": "#4FC3F7",
+   "subjects": [
+    {
+     "id": "hindi",
+     "name": "हिंदी",
+     "emoji": "📝",
+     "file": "classes/lkg/hindi.json",
+     "color": "#FF7043",
+     "sub": "व्यंजन"
+    },
+    {
+     "id": "english",
+     "name": "English",
+     "emoji": "📖",
+     "file": "classes/lkg/english.json",
+     "color": "#42A5F5",
+     "sub": "Words"
+    },
+    {
+     "id": "maths",
+     "name": "गणित",
+     "emoji": "🔢",
+     "file": "classes/lkg/maths.json",
+     "color": "#66BB6A",
+     "sub": "11 से 20"
+    },
+    {
+     "id": "general",
+     "name": "जानवर",
+     "emoji": "🐾",
+     "file": "classes/lkg/general.json",
+     "color": "#8D6E63",
+     "sub": "Animals"
+    }
+   ]
+  },
+  {
+   "id": "ukg",
+   "name": "UKG",
+   "sub": "Upper KG",
+   "emoji": "🚀",
+   "color": "#81C784",
+   "subjects": [
+    {
+     "id": "hindi",
+     "name": "हिंदी",
+     "emoji": "✍️",
+     "file": "classes/ukg/hindi.json",
+     "color": "#FF7043",
+     "sub": "शब्द और मात्रा"
+    },
+    {
+     "id": "english",
+     "name": "English",
+     "emoji": "↔️",
+     "file": "classes/ukg/english.json",
+     "color": "#42A5F5",
+     "sub": "Opposites, Days"
+    },
+    {
+     "id": "maths",
+     "name": "गणित",
+     "emoji": "➕",
+     "file": "classes/ukg/maths.json",
+     "color": "#66BB6A",
+     "sub": "जोड़ना"
+    },
+    {
+     "id": "general",
+     "name": "फल-सब्ज़ी",
+     "emoji": "🧺",
+     "file": "classes/ukg/general.json",
+     "color": "#FFA726",
+     "sub": "Fruits & Veg"
+    }
+   ]
+  },
+  {
+   "id": "class1",
+   "name": "कक्षा 1",
+   "sub": "Class 1",
+   "emoji": "1️⃣",
+   "color": "#BA68C8",
+   "subjects": [
+    {
+     "id": "maths",
+     "name": "गणित",
+     "emoji": "➕",
+     "file": "classes/class1/maths.json",
+     "color": "#66BB6A"
+    },
+    {
+     "id": "english",
+     "name": "English",
+     "emoji": "👨‍👩‍👧",
+     "file": "classes/class1/english.json",
+     "color": "#42A5F5"
+    },
+    {
+     "id": "evs",
+     "name": "पर्यावरण",
+     "emoji": "🧍",
+     "file": "classes/class1/evs.json",
+     "color": "#26A69A"
+    }
+   ]
+  },
+  {
+   "id": "class2",
+   "name": "कक्षा 2",
+   "sub": "Class 2",
+   "emoji": "2️⃣",
+   "color": "#FFB74D",
+   "subjects": [
+    {
+     "id": "maths",
+     "name": "गणित",
+     "emoji": "✖️",
+     "file": "classes/class2/maths.json",
+     "color": "#66BB6A"
+    },
+    {
+     "id": "english",
+     "name": "English",
+     "emoji": "📘",
+     "file": "classes/class2/english.json",
+     "color": "#42A5F5"
+    },
+    {
+     "id": "hindi",
+     "name": "हिंदी",
+     "emoji": "📕",
+     "file": "classes/class2/hindi.json",
+     "color": "#FF7043"
+    },
+    {
+     "id": "evs",
+     "name": "पर्यावरण",
+     "emoji": "🌳",
+     "file": "classes/class2/evs.json",
+     "color": "#26A69A"
+    }
+   ]
+  },
+  {
+   "id": "class3",
+   "name": "कक्षा 3",
+   "sub": "Class 3",
+   "emoji": "3️⃣",
+   "color": "#F06292",
+   "subjects": [
+    {
+     "id": "maths",
+     "name": "गणित",
+     "emoji": "➗",
+     "file": "classes/class3/maths.json",
+     "color": "#66BB6A"
+    },
+    {
+     "id": "science",
+     "name": "विज्ञान",
+     "emoji": "🪐",
+     "file": "classes/class3/science.json",
+     "color": "#5C6BC0"
+    },
+    {
+     "id": "english",
+     "name": "English",
+     "emoji": "🐣",
+     "file": "classes/class3/english.json",
+     "color": "#42A5F5"
+    }
+   ]
+  },
+  {
+   "id": "class4",
+   "name": "कक्षा 4",
+   "sub": "Class 4",
+   "emoji": "4️⃣",
+   "color": "#4DB6AC",
+   "subjects": [
+    {
+     "id": "maths",
+     "name": "गणित",
+     "emoji": "🍕",
+     "file": "classes/class4/maths.json",
+     "color": "#66BB6A"
+    },
+    {
+     "id": "science",
+     "name": "विज्ञान",
+     "emoji": "🔬",
+     "file": "classes/class4/science.json",
+     "color": "#5C6BC0"
+    },
+    {
+     "id": "english",
+     "name": "English",
+     "emoji": "📝",
+     "file": "classes/class4/english.json",
+     "color": "#42A5F5"
+    },
+    {
+     "id": "gk",
+     "name": "सामान्य ज्ञान",
+     "emoji": "🇮🇳",
+     "file": "classes/class4/gk.json",
+     "color": "#FF7043"
+    }
+   ]
+  },
+  {
+   "id": "class5",
+   "name": "कक्षा 5",
+   "sub": "Class 5",
+   "emoji": "5️⃣",
+   "color": "#7986CB",
+   "subjects": [
+    {
+     "id": "maths",
+     "name": "गणित",
+     "emoji": "📐",
+     "file": "classes/class5/maths.json",
+     "color": "#66BB6A"
+    },
+    {
+     "id": "science",
+     "name": "विज्ञान",
+     "emoji": "🧲",
+     "file": "classes/class5/science.json",
+     "color": "#5C6BC0"
+    },
+    {
+     "id": "english",
+     "name": "English",
+     "emoji": "⏳",
+     "file": "classes/class5/english.json",
+     "color": "#42A5F5"
+    },
+    {
+     "id": "gk",
+     "name": "सामान्य ज्ञान",
+     "emoji": "🌏",
+     "file": "classes/class5/gk.json",
+     "color": "#FF7043"
+    }
+   ]
+  }
+ ],
+ "development": [
+  {
+   "id": "yoga",
+   "name": "योग और कसरत",
+   "emoji": "🧘",
+   "file": "development/yoga.json",
+   "color": "#26A69A",
+   "sub": "शारीरिक विकास"
+  },
+  {
+   "id": "speaking",
+   "name": "बोलना सीखो",
+   "emoji": "🗣️",
+   "file": "development/speaking.json",
+   "color": "#42A5F5",
+   "sub": "कम्युनिकेशन स्किल"
+  },
+  {
+   "id": "brain",
+   "name": "दिमागी खेल",
+   "emoji": "🧩",
+   "file": "development/brain.json",
+   "color": "#AB47BC",
+   "sub": "मानसिक विकास"
+  },
+  {
+   "id": "practical",
+   "name": "घर पर प्रयोग",
+   "emoji": "🔬",
+   "file": "development/practical.json",
+   "color": "#FFA726",
+   "sub": "करके सीखो"
+  },
+  {
+   "id": "stories",
+   "name": "कहानी कोना",
+   "emoji": "📖",
+   "file": "development/stories.json",
+   "color": "#EF5350",
+   "sub": "सुनो और सीखो"
+  }
+ ],
+ "parent_tips": [
+  "रोज़ एक तय समय पर 20–30 मिनट बच्चे के साथ बैठकर ऐप से पढ़ाएँ।",
+  "कार्ड वाले पाठ में बच्चे से हर शब्द ज़ोर से दोहरवाएँ।",
+  "'घर पर प्रयोग' वाली एक्टिविटी हफ़्ते में 2 बार साथ में करें।",
+  "गलती पर डाँटें नहीं — 'फिर से कोशिश करो' कहें और सितारे मिलने पर तारीफ़ करें।",
+  "स्क्रीन टाइम सीमित रखें: पाठ के बाद आँखों की कसरत ज़रूर करवाएँ।"
+ ],
+ "teacher_tips": [
+  "क्लास में फ़ोन को प्रोजेक्टर/टीवी से जोड़कर कार्ड वाले पाठ सबको एक साथ दिखाएँ।",
+  "क्विज़ को टीम गेम बनाएँ — दो ग्रुप, जो सही बोले उसे पॉइंट।",
+  "'बोलना सीखो' से रोज़ सुबह 5 मिनट English बोलने का अभ्यास करवाएँ।",
+  "'Show and Tell' हर शनिवार करवाएँ — बच्चों का आत्मविश्वास बढ़ता है।",
+  "योग वाले पाठ से प्रार्थना के बाद 5 मिनट कसरत करवाएँ।"
+ ]
+}

@@ -1,0 +1,54 @@
+{
+ "title": "English",
+ "lessons": [
+  {
+   "id": "noun-verb",
+   "type": "quiz",
+   "title": "Noun or Verb?",
+   "emoji": "📝",
+   "lang": "en-IN",
+   "items": [
+    {
+     "q": "'run' is a...",
+     "options": [
+      "Noun",
+      "Verb"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "'Delhi' is a...",
+     "options": [
+      "Noun",
+      "Verb"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "'eat' is a...",
+     "options": [
+      "Noun",
+      "Verb"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "'table' is a...",
+     "options": [
+      "Noun",
+      "Verb"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "'write' is a...",
+     "options": [
+      "Noun",
+      "Verb"
+     ],
+     "answer": 1
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,77 @@
+name: Build SidKids APK
+
+# ऐप का कोड (lib/, pubspec.yaml आदि) बदलने पर अपने-आप APK बनेगा और Releases में जाएगा।
+# docs/ (कंटेंट) बदलने पर APK नहीं बनेगा — कंटेंट सीधे GitHub Pages से ऐप में आता है।
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'lib/**'
+      - 'pubspec.yaml'
+      - 'assets/**'
+      - 'scripts/**'
+      - '.github/workflows/**'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+          cache: true
+
+      - name: Android project files बनाएँ
+        run: |
+          flutter create --org com.sidtech366 --project-name sidkid --platforms android .
+          python3 scripts/patch_android.py
+
+      - name: Signing key
+        env:
+          KEYSTORE_BASE64: ${{ secrets.KEYSTORE_BASE64 }}
+          KEY_PASSWORD: ${{ secrets.KEY_PASSWORD }}
+        run: |
+          if [ -n "$KEYSTORE_BASE64" ]; then
+            echo "$KEYSTORE_BASE64" | base64 -d > android/app/upload-keystore.jks
+            printf 'storePassword=%s\nkeyPassword=%s\nkeyAlias=sidkid\nstoreFile=upload-keystore.jks\n' "$KEY_PASSWORD" "$KEY_PASSWORD" > android/key.properties
+            echo "Release key मिल गई ✅"
+          else
+            echo "::warning::KEYSTORE_BASE64 secret नहीं मिला — debug key से बन रहा है। इससे पुराने ऐप पर अपडेट install नहीं होगा!"
+          fi
+
+      - name: Get packages
+        run: flutter pub get
+
+      - name: Build APK
+        run: flutter build apk --release
+
+      - name: Version पढ़ें
+        id: ver
+        run: |
+          V=$(grep '^version:' pubspec.yaml | sed 's/version: *//' | tr '+' '-')
+          echo "name=$V" >> "$GITHUB_OUTPUT"
+          cp build/app/outputs/flutter-apk/app-release.apk sidkid.apk
+
+      - name: GitHub Release में डालें
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: v${{ steps.ver.outputs.name }}
+          name: SidKids v${{ steps.ver.outputs.name }}
+          files: sidkid.apk
+          make_latest: 'true'
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: sidkid-apk
+          path: sidkid.apk

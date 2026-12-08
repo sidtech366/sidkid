@@ -1,0 +1,109 @@
+{
+ "title": "English",
+ "lessons": [
+  {
+   "id": "plural",
+   "type": "quiz",
+   "title": "One and Many",
+   "emoji": "🎯",
+   "lang": "en-IN",
+   "items": [
+    {
+     "q": "One box, many ___",
+     "options": [
+      "boxs",
+      "boxes",
+      "boxies"
+     ],
+     "answer": 1,
+     "emoji": "📦"
+    },
+    {
+     "q": "One child, many ___",
+     "options": [
+      "childs",
+      "children",
+      "childes"
+     ],
+     "answer": 1,
+     "emoji": "🧒"
+    },
+    {
+     "q": "One pen, many ___",
+     "options": [
+      "pens",
+      "penes",
+      "pen"
+     ],
+     "answer": 0,
+     "emoji": "🖊️"
+    },
+    {
+     "q": "One mouse, many ___",
+     "options": [
+      "mouses",
+      "mices",
+      "mice"
+     ],
+     "answer": 2,
+     "emoji": "🐭"
+    },
+    {
+     "q": "One baby, many ___",
+     "options": [
+      "babys",
+      "babies",
+      "babyes"
+     ],
+     "answer": 1,
+     "emoji": "👶"
+    }
+   ]
+  },
+  {
+   "id": "opp2",
+   "type": "quiz",
+   "title": "Opposites",
+   "emoji": "↔️",
+   "lang": "en-IN",
+   "items": [
+    {
+     "q": "Opposite of Early?",
+     "options": [
+      "Late",
+      "Soon",
+      "Fast"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Opposite of Heavy?",
+     "options": [
+      "Big",
+      "Light",
+      "Hard"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Opposite of Inside?",
+     "options": [
+      "Under",
+      "Outside",
+      "Behind"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Opposite of Full?",
+     "options": [
+      "Empty",
+      "Half",
+      "Big"
+     ],
+     "answer": 0
+    }
+   ]
+  }
+ ]
+}

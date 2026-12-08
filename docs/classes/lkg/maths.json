@@ -1,0 +1,125 @@
+{
+ "title": "गणित",
+ "lessons": [
+  {
+   "id": "count20",
+   "type": "cards",
+   "title": "11 से 20 गिनती",
+   "emoji": "🔢",
+   "lang": "hi-IN",
+   "items": [
+    {
+     "big": "11",
+     "word": "ग्यारह • Eleven",
+     "speak": "ग्यारह, Eleven"
+    },
+    {
+     "big": "12",
+     "word": "बारह • Twelve",
+     "speak": "बारह, Twelve"
+    },
+    {
+     "big": "13",
+     "word": "तेरह • Thirteen",
+     "speak": "तेरह, Thirteen"
+    },
+    {
+     "big": "14",
+     "word": "चौदह • Fourteen",
+     "speak": "चौदह, Fourteen"
+    },
+    {
+     "big": "15",
+     "word": "पंद्रह • Fifteen",
+     "speak": "पंद्रह, Fifteen"
+    },
+    {
+     "big": "16",
+     "word": "सोलह • Sixteen",
+     "speak": "सोलह, Sixteen"
+    },
+    {
+     "big": "17",
+     "word": "सत्रह • Seventeen",
+     "speak": "सत्रह, Seventeen"
+    },
+    {
+     "big": "18",
+     "word": "अठारह • Eighteen",
+     "speak": "अठारह, Eighteen"
+    },
+    {
+     "big": "19",
+     "word": "उन्नीस • Nineteen",
+     "speak": "उन्नीस, Nineteen"
+    },
+    {
+     "big": "20",
+     "word": "बीस • Twenty",
+     "speak": "बीस, Twenty"
+    }
+   ]
+  },
+  {
+   "id": "bigger",
+   "type": "quiz",
+   "title": "कौन बड़ा?",
+   "emoji": "🐘",
+   "lang": "hi-IN",
+   "items": [
+    {
+     "q": "कौन सी संख्या बड़ी है?",
+     "options": [
+      "7",
+      "4"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "कौन सी संख्या बड़ी है?",
+     "options": [
+      "12",
+      "15"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "कौन सी संख्या छोटी है?",
+     "options": [
+      "9",
+      "3"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "5 के बाद क्या आता है?",
+     "options": [
+      "4",
+      "6",
+      "7",
+      "8"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "10 से पहले क्या आता है?",
+     "options": [
+      "11",
+      "8",
+      "9",
+      "12"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "कौन सी संख्या बड़ी है?",
+     "options": [
+      "20",
+      "18"
+     ],
+     "answer": 0
+    }
+   ]
+  }
+ ]
+}

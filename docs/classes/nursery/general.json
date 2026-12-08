@@ -1,0 +1,170 @@
+{
+ "title": "रंग और आकार",
+ "lessons": [
+  {
+   "id": "colors",
+   "type": "cards",
+   "title": "रंग पहचानो",
+   "emoji": "🎨",
+   "lang": "hi-IN",
+   "items": [
+    {
+     "big": "लाल",
+     "word": "Red",
+     "emoji": "🔴🍎🍓",
+     "speak": "लाल, Red"
+    },
+    {
+     "big": "पीला",
+     "word": "Yellow",
+     "emoji": "🟡🍌🌻",
+     "speak": "पीला, Yellow"
+    },
+    {
+     "big": "हरा",
+     "word": "Green",
+     "emoji": "🟢🍀🦜",
+     "speak": "हरा, Green"
+    },
+    {
+     "big": "नीला",
+     "word": "Blue",
+     "emoji": "🔵🐳💧",
+     "speak": "नीला, Blue"
+    },
+    {
+     "big": "नारंगी",
+     "word": "Orange",
+     "emoji": "🟠🍊🥕",
+     "speak": "नारंगी, Orange"
+    },
+    {
+     "big": "बैंगनी",
+     "word": "Purple",
+     "emoji": "🟣🍇🍆",
+     "speak": "बैंगनी, Purple"
+    },
+    {
+     "big": "काला",
+     "word": "Black",
+     "emoji": "⚫🐈🎱",
+     "speak": "काला, Black"
+    },
+    {
+     "big": "सफ़ेद",
+     "word": "White",
+     "emoji": "⚪☁️🥛",
+     "speak": "सफ़ेद, White"
+    }
+   ]
+  },
+  {
+   "id": "shapes",
+   "type": "cards",
+   "title": "आकार पहचानो",
+   "emoji": "🔺",
+   "lang": "hi-IN",
+   "items": [
+    {
+     "big": "गोला",
+     "word": "Circle",
+     "emoji": "⚪",
+     "speak": "गोला, Circle"
+    },
+    {
+     "big": "चौकोर",
+     "word": "Square",
+     "emoji": "🟥",
+     "speak": "चौकोर, Square"
+    },
+    {
+     "big": "त्रिभुज",
+     "word": "Triangle",
+     "emoji": "🔺",
+     "speak": "त्रिभुज, Triangle"
+    },
+    {
+     "big": "तारा",
+     "word": "Star",
+     "emoji": "⭐",
+     "speak": "तारा, Star"
+    },
+    {
+     "big": "दिल",
+     "word": "Heart",
+     "emoji": "❤️",
+     "speak": "दिल, Heart"
+    },
+    {
+     "big": "आयत",
+     "word": "Rectangle",
+     "emoji": "▬",
+     "speak": "आयत, Rectangle"
+    }
+   ]
+  },
+  {
+   "id": "color-quiz",
+   "type": "quiz",
+   "title": "कौन सा रंग?",
+   "emoji": "🎯",
+   "lang": "hi-IN",
+   "items": [
+    {
+     "q": "केला किस रंग का होता है?",
+     "options": [
+      "लाल",
+      "पीला",
+      "नीला",
+      "काला"
+     ],
+     "answer": 1,
+     "emoji": "🍌"
+    },
+    {
+     "q": "घास किस रंग की होती है?",
+     "options": [
+      "हरी",
+      "सफ़ेद",
+      "बैंगनी",
+      "नारंगी"
+     ],
+     "answer": 0,
+     "emoji": "🌿"
+    },
+    {
+     "q": "आसमान किस रंग का होता है?",
+     "options": [
+      "लाल",
+      "काला",
+      "नीला",
+      "पीला"
+     ],
+     "answer": 2,
+     "emoji": "☁️"
+    },
+    {
+     "q": "टमाटर किस रंग का होता है?",
+     "options": [
+      "हरा",
+      "लाल",
+      "नीला",
+      "सफ़ेद"
+     ],
+     "answer": 1,
+     "emoji": "🍅"
+    },
+    {
+     "q": "यह कौन सा आकार है? 🔺",
+     "options": [
+      "गोला",
+      "तारा",
+      "त्रिभुज",
+      "चौकोर"
+     ],
+     "answer": 2
+    }
+   ]
+  }
+ ]
+}
