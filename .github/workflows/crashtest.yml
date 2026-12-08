@@ -2,9 +2,9 @@ name: Crash Test (emulator)
 
 on:
   workflow_dispatch:
-  push:
-    paths:
-      - '.github/workflows/crashtest.yml'
+  workflow_run:
+    workflows: ["Build SidKids APK"]
+    types: [completed]
 
 permissions:
   contents: write

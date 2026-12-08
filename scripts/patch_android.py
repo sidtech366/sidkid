@@ -36,6 +36,21 @@ if "TTS_SERVICE" not in m:
 man.write_text(m, encoding="utf-8")
 print("Manifest patched")
 
+# ---------- ProGuard/R8 rules (WorkManager/Room को हटने से बचाएँ — इसी से crash होता था) ----------
+(app / "proguard-rules.pro").write_text(
+    "-keep class androidx.work.** { *; }\n"
+    "-keep class androidx.room.** { *; }\n"
+    "-keep class * extends androidx.room.RoomDatabase { *; }\n"
+    "-keep class androidx.startup.** { *; }\n"
+    "-keep class com.google.android.gms.ads.** { *; }\n"
+    "-keep class io.flutter.plugins.googlemobileads.** { *; }\n"
+    "-keep class com.tundralabs.fluttertts.** { *; }\n"
+    "-dontwarn androidx.work.**\n"
+    "-dontwarn androidx.room.**\n",
+    encoding="utf-8",
+)
+print("proguard-rules.pro written")
+
 # ---------- build.gradle(.kts) ----------
 kts = app / "build.gradle.kts"
 groovy = app / "build.gradle"
@@ -72,7 +87,8 @@ if kts.exists():
         )
         g = g.replace(
             'signingConfig = signingConfigs.getByName("debug")',
-            'signingConfig = if (keystorePropertiesFile.exists()) signingConfigs.getByName("release") else signingConfigs.getByName("debug")',
+            'signingConfig = if (keystorePropertiesFile.exists()) signingConfigs.getByName("release") else signingConfigs.getByName("debug")\n'
+            '            proguardFiles(getDefaultProguardFile("proguard-android-optimize.txt"), "proguard-rules.pro")',
         )
     g = re.sub(r"minSdk\s*=\s*flutter\.minSdkVersion", "minSdk = maxOf(flutter.minSdkVersion, 23)", g)
     kts.write_text(g, encoding="utf-8")
