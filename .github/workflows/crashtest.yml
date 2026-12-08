@@ -1,0 +1,55 @@
+name: Crash Test (emulator)
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/crashtest.yml'
+
+permissions:
+  contents: write
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Enable KVM
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules
+          sudo udevadm trigger --name-match=kvm
+
+      - name: Download latest APK
+        run: curl -L -o sidkid.apk https://github.com/sidtech366/sidkid/releases/latest/download/sidkid.apk && ls -la sidkid.apk
+
+      - name: Manifest dump
+        run: |
+          AAPT=$(ls $ANDROID_HOME/build-tools/*/aapt2 | tail -1)
+          $AAPT dump xmltree sidkid.apk --file AndroidManifest.xml > manifest.txt 2>&1 || true
+          $AAPT dump badging sidkid.apk > badging.txt 2>&1 || true
+
+      - uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: 34
+          arch: x86_64
+          target: google_apis
+          disable-animations: true
+          script: |
+            adb install -r sidkid.apk || true
+            adb logcat -c || true
+            adb shell monkey -p com.sidtech366.sidkid -c android.intent.category.LAUNCHER 1 || true
+            sleep 30
+            adb logcat -d > logcat_full.txt || true
+            adb exec-out screencap -p > screen.png || true
+
+      - name: Save logs
+        if: always()
+        run: |
+          mkdir out && cp manifest.txt badging.txt logcat_full.txt screen.png out/ 2>/dev/null || true
+          grep -E "AndroidRuntime|FATAL|flutter|sidkid|Ads|E/|Exception" logcat_full.txt | tail -400 > out/logcat_important.txt 2>/dev/null || true
+          cd out
+          git init -q
+          git config user.name "ci-bot"; git config user.email "ci-bot@users.noreply.github.com"
+          git checkout -q -b crash-logs
+          git add -A && git commit -q -m "crash logs"
+          git push -f "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}" crash-logs
