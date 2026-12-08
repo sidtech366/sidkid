@@ -51,7 +51,7 @@ jobs:
           fi
 
       - name: Get packages
-        run: flutter pub get
+        run: flutter pub upgrade && flutter pub deps --style=compact | grep -E "google_mobile_ads|flutter_tts|package_info|google_fonts" | tee -a analyze.log
 
       - name: Code check
         run: flutter analyze lib --no-fatal-infos --no-fatal-warnings 2>&1 | tee analyze.log
