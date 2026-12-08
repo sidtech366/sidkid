@@ -1,3 +1,5 @@
+import 'dart:io';
+
 import 'package:flutter/material.dart';
 import 'package:package_info_plus/package_info_plus.dart';
 import 'package:url_launcher/url_launcher.dart';
@@ -11,12 +13,22 @@ import 'content_service.dart';
 class UpdateService {
   static bool _shownThisSession = false;
 
+  /// फ़ोन के प्रोसेसर के हिसाब से सही (छोटा) APK
+  static String _apkUrlForDevice(Map<String, dynamic> u) {
+    final v = Platform.version;
+    if (v.contains('android_arm64')) return s(u['apk_url']);
+    if (v.contains('android_arm') && s(u['apk_url_armv7']).isNotEmpty) return s(u['apk_url_armv7']);
+    if (v.contains('android_x64') && s(u['apk_url_x86_64']).isNotEmpty) return s(u['apk_url_x86_64']);
+    return s(u['apk_url']);
+  }
+
   static Future<void> check(BuildContext context, {bool manual = false}) async {
     if (!manual && _shownThisSession) return;
     final cs = ContentService.instance;
     final u = manual ? await cs.refreshUpdateInfo() : cs.update;
     final info = await PackageInfo.fromPlatform();
-    final current = int.tryParse(info.buildNumber) ?? 0;
+    // split-per-abi में Android versionCode = ABI×1000 + code होता है, इसलिए %1000
+    final current = (int.tryParse(info.buildNumber) ?? 0) % 1000;
     final latest = u == null ? 0 : toInt(u['latest_version_code']);
 
     if (!context.mounted) return;
@@ -31,7 +43,7 @@ class UpdateService {
 
     _shownThisSession = true;
     final force = u['force_update'] == true;
-    final url = s(u['apk_url']);
+    final url = _apkUrlForDevice(u);
     final notes = strings(u['changelog']);
 
     await showDialog<void>(

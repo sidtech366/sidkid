@@ -1,6 +1,6 @@
 /// ऐप की मुख्य सेटिंग्स
 class AppConfig {
-  static const String appName = 'SidKids';
+  static const String appName = 'SidKid';
   static const String tagline = 'खेल खेल में पढ़ाई';
 
   /// सारा कंटेंट GitHub से आता है (docs/ फ़ोल्डर)।

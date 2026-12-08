@@ -51,7 +51,7 @@ class ClassScreen extends StatelessWidget {
   }
 }
 
-/// एक विषय के सारे पाठ
+/// एक विषय: अध्याय (chapters) या सीधे पाठ
 class SubjectScreen extends StatefulWidget {
   final Map<String, dynamic> data;
   const SubjectScreen({super.key, required this.data});
@@ -69,12 +69,13 @@ class _SubjectScreenState extends State<SubjectScreen> {
     _future = ContentService.instance.load(s(widget.data['file']));
   }
 
-  static const _typeLabel = {
-    'cards': '👀 देखो और सुनो',
-    'quiz': '🎯 खेलो और जीतो',
-    'activity': '🤸 करके सीखो',
-    'story': '📖 कहानी सुनो',
-  };
+  int _chapterStars(String prefix, List<Map<String, dynamic>> lessons) {
+    int t = 0;
+    for (var i = 0; i < lessons.length; i++) {
+      t += ContentService.instance.stars(lessonKey(prefix, lessons[i], i));
+    }
+    return t;
+  }
 
   @override
   Widget build(BuildContext context) {
@@ -93,8 +94,9 @@ class _SubjectScreenState extends State<SubjectScreen> {
           if (snap.connectionState != ConnectionState.done) {
             return const Center(child: CircularProgressIndicator());
           }
+          final chapters = maps(snap.data?['chapters']);
           final lessons = maps(snap.data?['lessons']);
-          if (lessons.isEmpty) {
+          if (chapters.isEmpty && lessons.isEmpty) {
             return Center(
               child: Column(
                 mainAxisSize: MainAxisSize.min,
@@ -111,66 +113,83 @@ class _SubjectScreenState extends State<SubjectScreen> {
               ),
             );
           }
+          if (chapters.isEmpty) {
+            return LessonListView(lessons: lessons, keyPrefix: file, color: color);
+          }
           return ListView.separated(
             padding: const EdgeInsets.all(16),
-            itemCount: lessons.length,
+            itemCount: chapters.length,
             separatorBuilder: (_, __) => const SizedBox(height: 12),
             itemBuilder: (context, i) {
-              final lesson = lessons[i];
-              final key = '$file#${s(lesson['id']).isEmpty ? i : s(lesson['id'])}';
-              final stars = ContentService.instance.stars(key);
-              final type = s(lesson['type']);
+              final ch = chapters[i];
+              final chLessons = maps(ch['lessons']);
+              final prefix = '$file#${s(ch['id']).isEmpty ? 'c$i' : s(ch['id'])}';
+              final got = _chapterStars(prefix, chLessons);
+              final max = chLessons.length * 3;
               return TapScale(
                 onTap: () async {
-                  await openLesson(context, lesson, key, color);
+                  await Navigator.push(
+                    context,
+                    MaterialPageRoute<void>(
+                      builder: (_) => Scaffold(
+                        appBar: AppBar(
+                          title: Text(
+                            '${i + 1}. ${s(ch['title'])}',
+                            style: const TextStyle(fontWeight: FontWeight.w900),
+                          ),
+                        ),
+                        body: LessonListView(lessons: chLessons, keyPrefix: prefix, color: color),
+                      ),
+                    ),
+                  );
                   if (mounted) setState(() {});
                 },
                 child: Container(
                   padding: const EdgeInsets.all(14),
                   decoration: BoxDecoration(
-                    color: Colors.white,
                     borderRadius: BorderRadius.circular(24),
-                    border: Border.all(color: lighten(color, 0.5), width: 2),
+                    gradient: LinearGradient(colors: [color, lighten(color, 0.4)]),
                     boxShadow: [
-                      BoxShadow(
-                        color: color.withValues(alpha: 0.15),
-                        blurRadius: 10,
-                        offset: const Offset(0, 4),
-                      ),
+                      BoxShadow(color: color.withValues(alpha: 0.3), blurRadius: 10, offset: const Offset(0, 4)),
                     ],
                   ),
                   child: Row(
                     children: [
                       Container(
-                        width: 64,
-                        height: 64,
+                        width: 58,
+                        height: 58,
                         alignment: Alignment.center,
-                        decoration: BoxDecoration(
-                          color: lighten(color, 0.75),
-                          borderRadius: BorderRadius.circular(18),
-                        ),
-                        child: Text(s(lesson['emoji']), style: const TextStyle(fontSize: 34)),
+                        decoration: const BoxDecoration(color: Colors.white, shape: BoxShape.circle),
+                        child: Text(s(ch['emoji']).isEmpty ? '${i + 1}' : s(ch['emoji']),
+                            style: const TextStyle(fontSize: 30, fontWeight: FontWeight.w900)),
                       ),
                       const SizedBox(width: 14),
                       Expanded(
                         child: Column(
                           crossAxisAlignment: CrossAxisAlignment.start,
                           children: [
+                            Text('अध्याय ${i + 1}', style: const TextStyle(color: Colors.white70, fontSize: 14)),
                             Text(
-                              s(lesson['title']),
-                              style: const TextStyle(fontSize: 19, fontWeight: FontWeight.w800),
+                              s(ch['title']),
+                              style: const TextStyle(color: Colors.white, fontSize: 20, fontWeight: FontWeight.w800),
                             ),
-                            Text(
-                              _typeLabel[type] ?? '',
-                              style: const TextStyle(color: Colors.black54),
+                            const SizedBox(height: 4),
+                            ClipRRect(
+                              borderRadius: BorderRadius.circular(8),
+                              child: LinearProgressIndicator(
+                                value: max == 0 ? 0 : got / max,
+                                minHeight: 7,
+                                color: Colors.white,
+                                backgroundColor: Colors.white24,
+                              ),
                             ),
                           ],
                         ),
                       ),
-                      Text(
-                        '${'⭐' * stars}${'☆' * (stars >= 3 ? 0 : 3 - stars)}',
-                        style: const TextStyle(fontSize: 16),
-                      ),
+                      const SizedBox(width: 10),
+                      Text('${chLessons.length} पाठ\n⭐ $got',
+                          textAlign: TextAlign.center,
+                          style: const TextStyle(color: Colors.white, fontWeight: FontWeight.w700)),
                     ],
                   ),
                 ),
@@ -179,6 +198,90 @@ class _SubjectScreenState extends State<SubjectScreen> {
           );
         },
       ),
+    );
+  }
+}
+
+String lessonKey(String prefix, Map<String, dynamic> lesson, int i) =>
+    '$prefix#${s(lesson['id']).isEmpty ? i : s(lesson['id'])}';
+
+/// पाठों की सूची (अध्याय के अंदर या सीधे विषय में)
+class LessonListView extends StatefulWidget {
+  final List<Map<String, dynamic>> lessons;
+  final String keyPrefix;
+  final Color color;
+  const LessonListView({super.key, required this.lessons, required this.keyPrefix, required this.color});
+
+  @override
+  State<LessonListView> createState() => _LessonListViewState();
+}
+
+class _LessonListViewState extends State<LessonListView> {
+  static const _typeLabel = {
+    'cards': '👀 देखो और सुनो',
+    'quiz': '🎯 खेलो और जीतो',
+    'activity': '🤸 करके सीखो',
+  };
+
+  @override
+  Widget build(BuildContext context) {
+    final color = widget.color;
+    final lessons = widget.lessons;
+    return ListView.separated(
+      padding: const EdgeInsets.all(16),
+      itemCount: lessons.length,
+      separatorBuilder: (_, __) => const SizedBox(height: 12),
+      itemBuilder: (context, i) {
+        final lesson = lessons[i];
+        final key = lessonKey(widget.keyPrefix, lesson, i);
+        final stars = ContentService.instance.stars(key);
+        final type = s(lesson['type']);
+        return TapScale(
+          onTap: () async {
+            await openLesson(context, lesson, key, color);
+            if (mounted) setState(() {});
+          },
+          child: Container(
+            padding: const EdgeInsets.all(14),
+            decoration: BoxDecoration(
+              color: Colors.white,
+              borderRadius: BorderRadius.circular(24),
+              border: Border.all(color: lighten(color, 0.5), width: 2),
+              boxShadow: [
+                BoxShadow(color: color.withValues(alpha: 0.15), blurRadius: 10, offset: const Offset(0, 4)),
+              ],
+            ),
+            child: Row(
+              children: [
+                Container(
+                  width: 64,
+                  height: 64,
+                  alignment: Alignment.center,
+                  decoration: BoxDecoration(
+                    color: lighten(color, 0.75),
+                    borderRadius: BorderRadius.circular(18),
+                  ),
+                  child: Text(s(lesson['emoji']), style: const TextStyle(fontSize: 34)),
+                ),
+                const SizedBox(width: 14),
+                Expanded(
+                  child: Column(
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: [
+                      Text(s(lesson['title']), style: const TextStyle(fontSize: 19, fontWeight: FontWeight.w800)),
+                      Text(_typeLabel[type] ?? '', style: const TextStyle(color: Colors.black54)),
+                    ],
+                  ),
+                ),
+                Text(
+                  '${'⭐' * stars}${'☆' * (stars >= 3 ? 0 : 3 - stars)}',
+                  style: const TextStyle(fontSize: 16),
+                ),
+              ],
+            ),
+          ),
+        );
+      },
     );
   }
 }

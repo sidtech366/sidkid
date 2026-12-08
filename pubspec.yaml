@@ -1,9 +1,9 @@
 name: sidkid
-description: "SidKids - खेल खेल में पढ़ाई (Nursery से 5th क्लास) by SidTech 366"
+description: "SidKid - खेल खेल में पढ़ाई (Nursery से 5th क्लास) by SidTech 366"
 publish_to: 'none'
 
 # version: नाम+कोड  →  हर नए अपडेट पर + के बाद वाला नंबर 1 बढ़ाएँ (जैसे 1.0.1+2)
-version: 1.0.0+1
+version: 1.1.0+2
 
 environment:
   sdk: '>=3.4.0 <4.0.0'

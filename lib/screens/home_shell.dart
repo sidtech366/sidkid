@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:url_launcher/url_launcher.dart';
 
 import '../config.dart';
+import '../games/games_tab.dart';
 import '../services/ads_service.dart';
 import '../services/content_service.dart';
 import '../services/update_service.dart';
@@ -33,11 +34,12 @@ class _HomeShellState extends State<HomeShell> {
   Widget build(BuildContext context) {
     final pages = <Widget>[
       HomeTab(onChanged: _refresh),
+      const GamesTab(),
       const DevelopmentTab(),
       const ProgressTab(),
       GrownupScreen(onChanged: _refresh),
     ];
-    const titles = ['SidKids 🦉', 'विकास कोना 🌱', 'मेरे सितारे ⭐', 'बड़ों के लिए 👨‍👩‍👧'];
+    const titles = ['SidKid 🦉', 'खेल 🎲', 'विकास कोना 🌱', 'मेरे सितारे ⭐', 'बड़ों के लिए 👨‍👩‍👧'];
 
     return Scaffold(
       appBar: AppBar(
@@ -70,6 +72,7 @@ class _HomeShellState extends State<HomeShell> {
             onDestinationSelected: (i) => setState(() => _tab = i),
             destinations: const [
               NavigationDestination(icon: Icon(Icons.home_rounded), label: 'होम'),
+              NavigationDestination(icon: Icon(Icons.sports_esports_rounded), label: 'खेल'),
               NavigationDestination(icon: Icon(Icons.self_improvement_rounded), label: 'विकास'),
               NavigationDestination(icon: Icon(Icons.star_rounded), label: 'सितारे'),
               NavigationDestination(icon: Icon(Icons.family_restroom_rounded), label: 'बड़ों के लिए'),
@@ -393,16 +396,17 @@ class AppDrawer extends StatelessWidget {
                 )
                 .toList(),
           ),
+          ListTile(leading: const Icon(Icons.sports_esports_rounded), title: const Text('खेल (लूडो, साँप-सीढ़ी...)'), onTap: () => tab(1)),
           ListTile(
             leading: const Icon(Icons.self_improvement_rounded),
             title: const Text('विकास कोना'),
-            onTap: () => tab(1),
+            onTap: () => tab(2),
           ),
-          ListTile(leading: const Icon(Icons.star_rounded), title: const Text('मेरे सितारे'), onTap: () => tab(2)),
+          ListTile(leading: const Icon(Icons.star_rounded), title: const Text('मेरे सितारे'), onTap: () => tab(3)),
           ListTile(
             leading: const Icon(Icons.family_restroom_rounded),
             title: const Text('अभिभावक / शिक्षक'),
-            onTap: () => tab(3),
+            onTap: () => tab(4),
           ),
           const Divider(),
           ListTile(
@@ -418,7 +422,7 @@ class AppDrawer extends StatelessWidget {
               leading: const Icon(Icons.share_rounded),
               title: const Text('ऐप शेयर करें'),
               onTap: () => _open(
-                'https://wa.me/?text=${Uri.encodeComponent('बच्चों के लिए खेल खेल में पढ़ाई वाला ऐप SidKids 🦉\n$shareUrl')}',
+                'https://wa.me/?text=${Uri.encodeComponent('बच्चों के लिए खेल खेल में पढ़ाई वाला ऐप SidKid 🦉\n$shareUrl')}',
               ),
             ),
           ListTile(

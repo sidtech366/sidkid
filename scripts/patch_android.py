@@ -9,7 +9,7 @@ import pathlib
 import re
 
 ADMOB_APP_ID = "ca-app-pub-3940256099942544~3347511713"  # Google की TEST App ID
-APP_LABEL = "SidKids"
+APP_LABEL = "SidKid"
 
 app = pathlib.Path("android/app")
 

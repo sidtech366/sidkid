@@ -1,5 +1,5 @@
 {
- "version": 1,
+ "version": 2,
  "notice": "",
  "classes": [
   {
@@ -15,7 +15,7 @@
      "emoji": "🅰️",
      "file": "classes/nursery/hindi.json",
      "color": "#FF7043",
-     "sub": "स्वर"
+     "sub": "स्वर, शब्द, कविता"
     },
     {
      "id": "english",
@@ -23,7 +23,7 @@
      "emoji": "🔤",
      "file": "classes/nursery/english.json",
      "color": "#42A5F5",
-     "sub": "A to Z"
+     "sub": "Letters, Rhymes"
     },
     {
      "id": "maths",
@@ -31,15 +31,15 @@
      "emoji": "🔢",
      "file": "classes/nursery/maths.json",
      "color": "#66BB6A",
-     "sub": "1 से 10"
+     "sub": "गिनती, आकार"
     },
     {
-     "id": "general",
-     "name": "रंग और आकार",
-     "emoji": "🎨",
-     "file": "classes/nursery/general.json",
+     "id": "world",
+     "name": "मेरी दुनिया",
+     "emoji": "🌍",
+     "file": "classes/nursery/world.json",
      "color": "#AB47BC",
-     "sub": "Colours & Shapes"
+     "sub": "रंग, फल, जानवर"
     }
    ]
   },
@@ -64,7 +64,7 @@
      "emoji": "📖",
      "file": "classes/lkg/english.json",
      "color": "#42A5F5",
-     "sub": "Words"
+     "sub": "Phonics, Words"
     },
     {
      "id": "maths",
@@ -72,15 +72,15 @@
      "emoji": "🔢",
      "file": "classes/lkg/maths.json",
      "color": "#66BB6A",
-     "sub": "11 से 20"
+     "sub": "1-50, पहले-बाद"
     },
     {
-     "id": "general",
-     "name": "जानवर",
-     "emoji": "🐾",
-     "file": "classes/lkg/general.json",
-     "color": "#8D6E63",
-     "sub": "Animals"
+     "id": "evs",
+     "name": "मेरा परिवेश",
+     "emoji": "🌳",
+     "file": "classes/lkg/evs.json",
+     "color": "#26A69A",
+     "sub": "जानवर, पक्षी, मौसम"
     }
    ]
   },
@@ -97,15 +97,15 @@
      "emoji": "✍️",
      "file": "classes/ukg/hindi.json",
      "color": "#FF7043",
-     "sub": "शब्द और मात्रा"
+     "sub": "शब्द और मात्राएँ"
     },
     {
      "id": "english",
      "name": "English",
-     "emoji": "↔️",
+     "emoji": "📘",
      "file": "classes/ukg/english.json",
      "color": "#42A5F5",
-     "sub": "Opposites, Days"
+     "sub": "Words, Days, Months"
     },
     {
      "id": "maths",
@@ -113,15 +113,15 @@
      "emoji": "➕",
      "file": "classes/ukg/maths.json",
      "color": "#66BB6A",
-     "sub": "जोड़ना"
+     "sub": "1-100, जोड़, घटाव"
     },
     {
-     "id": "general",
-     "name": "फल-सब्ज़ी",
+     "id": "evs",
+     "name": "मेरा परिवेश",
      "emoji": "🧺",
-     "file": "classes/ukg/general.json",
-     "color": "#FFA726",
-     "sub": "Fruits & Veg"
+     "file": "classes/ukg/evs.json",
+     "color": "#26A69A",
+     "sub": "सहायक, यातायात, शरीर"
     }
    ]
   },
@@ -137,21 +137,40 @@
      "name": "गणित",
      "emoji": "➕",
      "file": "classes/class1/maths.json",
-     "color": "#66BB6A"
+     "color": "#66BB6A",
+     "sub": "संख्याएँ, जोड़, घटाव"
+    },
+    {
+     "id": "hindi",
+     "name": "हिंदी",
+     "emoji": "📕",
+     "file": "classes/class1/hindi.json",
+     "color": "#FF7043",
+     "sub": "वर्णमाला, मात्राएँ"
     },
     {
      "id": "english",
      "name": "English",
-     "emoji": "👨‍👩‍👧",
+     "emoji": "📘",
      "file": "classes/class1/english.json",
-     "color": "#42A5F5"
+     "color": "#42A5F5",
+     "sub": "Words & Sentences"
     },
     {
      "id": "evs",
      "name": "पर्यावरण",
-     "emoji": "🧍",
+     "emoji": "🌳",
      "file": "classes/class1/evs.json",
-     "color": "#26A69A"
+     "color": "#26A69A",
+     "sub": "शरीर, भोजन, पौधे"
+    },
+    {
+     "id": "gk",
+     "name": "सामान्य ज्ञान",
+     "emoji": "💡",
+     "file": "classes/class1/gk.json",
+     "color": "#FFA726",
+     "sub": "आस-पास की बातें"
     }
    ]
   },
@@ -167,28 +186,40 @@
      "name": "गणित",
      "emoji": "✖️",
      "file": "classes/class2/maths.json",
-     "color": "#66BB6A"
-    },
-    {
-     "id": "english",
-     "name": "English",
-     "emoji": "📘",
-     "file": "classes/class2/english.json",
-     "color": "#42A5F5"
+     "color": "#66BB6A",
+     "sub": "3-अंकीय संख्याएँ, गुणा"
     },
     {
      "id": "hindi",
      "name": "हिंदी",
-     "emoji": "📕",
+     "emoji": "📗",
      "file": "classes/class2/hindi.json",
-     "color": "#FF7043"
+     "color": "#FF7043",
+     "sub": "व्याकरण की शुरुआत"
+    },
+    {
+     "id": "english",
+     "name": "English",
+     "emoji": "📗",
+     "file": "classes/class2/english.json",
+     "color": "#42A5F5",
+     "sub": "Grammar basics"
     },
     {
      "id": "evs",
      "name": "पर्यावरण",
-     "emoji": "🌳",
+     "emoji": "🌍",
      "file": "classes/class2/evs.json",
-     "color": "#26A69A"
+     "color": "#26A69A",
+     "sub": "पौधे, पानी, हवा"
+    },
+    {
+     "id": "gk",
+     "name": "सामान्य ज्ञान",
+     "emoji": "💡",
+     "file": "classes/class2/gk.json",
+     "color": "#FFA726",
+     "sub": "भारत और दुनिया"
     }
    ]
   },
@@ -204,21 +235,40 @@
      "name": "गणित",
      "emoji": "➗",
      "file": "classes/class3/maths.json",
-     "color": "#66BB6A"
+     "color": "#66BB6A",
+     "sub": "4-अंकीय संख्याएँ, गुणा-भाग"
     },
     {
-     "id": "science",
-     "name": "विज्ञान",
-     "emoji": "🪐",
-     "file": "classes/class3/science.json",
-     "color": "#5C6BC0"
+     "id": "hindi",
+     "name": "हिंदी",
+     "emoji": "📘",
+     "file": "classes/class3/hindi.json",
+     "color": "#FF7043",
+     "sub": "संज्ञा, सर्वनाम, विशेषण"
     },
     {
      "id": "english",
      "name": "English",
-     "emoji": "🐣",
+     "emoji": "📙",
      "file": "classes/class3/english.json",
-     "color": "#42A5F5"
+     "color": "#42A5F5",
+     "sub": "Nouns, Adjectives, Tenses"
+    },
+    {
+     "id": "science",
+     "name": "विज्ञान",
+     "emoji": "🔬",
+     "file": "classes/class3/science.json",
+     "color": "#5C6BC0",
+     "sub": "सौरमंडल, पौधे, पदार्थ"
+    },
+    {
+     "id": "gk",
+     "name": "सामान्य ज्ञान",
+     "emoji": "💡",
+     "file": "classes/class3/gk.json",
+     "color": "#FFA726",
+     "sub": "भारत, खेल, विज्ञान"
     }
    ]
   },
@@ -232,30 +282,42 @@
     {
      "id": "maths",
      "name": "गणित",
-     "emoji": "🍕",
+     "emoji": "📐",
      "file": "classes/class4/maths.json",
-     "color": "#66BB6A"
+     "color": "#66BB6A",
+     "sub": "बड़ी संख्याएँ, भिन्न, दशमलव"
     },
     {
-     "id": "science",
-     "name": "विज्ञान",
-     "emoji": "🔬",
-     "file": "classes/class4/science.json",
-     "color": "#5C6BC0"
+     "id": "hindi",
+     "name": "हिंदी",
+     "emoji": "📙",
+     "file": "classes/class4/hindi.json",
+     "color": "#FF7043",
+     "sub": "व्याकरण, मुहावरे"
     },
     {
      "id": "english",
      "name": "English",
-     "emoji": "📝",
+     "emoji": "📓",
      "file": "classes/class4/english.json",
-     "color": "#42A5F5"
+     "color": "#42A5F5",
+     "sub": "Tenses, Prepositions"
+    },
+    {
+     "id": "science",
+     "name": "विज्ञान",
+     "emoji": "🧪",
+     "file": "classes/class4/science.json",
+     "color": "#5C6BC0",
+     "sub": "पाचन, पौधे, ऊर्जा"
     },
     {
      "id": "gk",
      "name": "सामान्य ज्ञान",
-     "emoji": "🇮🇳",
+     "emoji": "💡",
      "file": "classes/class4/gk.json",
-     "color": "#FF7043"
+     "color": "#FFA726",
+     "sub": "राज्य, महापुरुष, आविष्कार"
     }
    ]
   },
@@ -269,30 +331,42 @@
     {
      "id": "maths",
      "name": "गणित",
-     "emoji": "📐",
+     "emoji": "📊",
      "file": "classes/class5/maths.json",
-     "color": "#66BB6A"
+     "color": "#66BB6A",
+     "sub": "LCM, HCF, प्रतिशत, कोण"
+    },
+    {
+     "id": "hindi",
+     "name": "हिंदी",
+     "emoji": "📓",
+     "file": "classes/class5/hindi.json",
+     "color": "#FF7043",
+     "sub": "व्याकरण, लोकोक्तियाँ"
+    },
+    {
+     "id": "english",
+     "name": "English",
+     "emoji": "📔",
+     "file": "classes/class5/english.json",
+     "color": "#42A5F5",
+     "sub": "Advanced grammar"
     },
     {
      "id": "science",
      "name": "विज्ञान",
      "emoji": "🧲",
      "file": "classes/class5/science.json",
-     "color": "#5C6BC0"
-    },
-    {
-     "id": "english",
-     "name": "English",
-     "emoji": "⏳",
-     "file": "classes/class5/english.json",
-     "color": "#42A5F5"
+     "color": "#5C6BC0",
+     "sub": "शरीर तंत्र, चुंबक, मशीनें"
     },
     {
      "id": "gk",
      "name": "सामान्य ज्ञान",
-     "emoji": "🌏",
+     "emoji": "💡",
      "file": "classes/class5/gk.json",
-     "color": "#FF7043"
+     "color": "#FFA726",
+     "sub": "दुनिया, अंतरिक्ष"
     }
    ]
   }

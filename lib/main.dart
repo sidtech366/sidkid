@@ -7,11 +7,11 @@ import 'screens/splash_screen.dart';
 void main() {
   WidgetsFlutterBinding.ensureInitialized();
   SystemChrome.setPreferredOrientations([DeviceOrientation.portraitUp]);
-  runApp(const SidKidsApp());
+  runApp(const SidKidApp());
 }
 
-class SidKidsApp extends StatelessWidget {
-  const SidKidsApp({super.key});
+class SidKidApp extends StatelessWidget {
+  const SidKidApp({super.key});
 
   @override
   Widget build(BuildContext context) {
@@ -22,7 +22,7 @@ class SidKidsApp extends StatelessWidget {
       scaffoldBackgroundColor: const Color(0xFFFFF8F0),
     );
     return MaterialApp(
-      title: 'SidKids',
+      title: 'SidKid',
       debugShowCheckedModeBanner: false,
       theme: base.copyWith(
         appBarTheme: const AppBarTheme(

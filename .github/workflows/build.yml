@@ -1,4 +1,4 @@
-name: Build SidKids APK
+name: Build SidKid APK
 
 # ऐप का कोड (lib/, pubspec.yaml आदि) बदलने पर अपने-आप APK बनेगा और Releases में जाएगा।
 # docs/ (कंटेंट) बदलने पर APK नहीं बनेगा — कंटेंट सीधे GitHub Pages से ऐप में आता है।
@@ -59,7 +59,7 @@ jobs:
       - name: Build APK
         run: |
           set -o pipefail
-          flutter build apk --release 2>&1 | tee build.log
+          flutter build apk --release --split-per-abi --obfuscate --split-debug-info=build/symbols 2>&1 | tee build.log
 
       - name: एरर लॉग सेव करें (सिर्फ़ फेल होने पर)
         if: failure()
@@ -76,14 +76,20 @@ jobs:
         run: |
           V=$(grep '^version:' pubspec.yaml | sed 's/version: *//' | tr '+' '-')
           echo "name=$V" >> "$GITHUB_OUTPUT"
-          cp build/app/outputs/flutter-apk/app-release.apk sidkid.apk
+          ls -la build/app/outputs/flutter-apk/
+          cp build/app/outputs/flutter-apk/app-arm64-v8a-release.apk sidkid.apk
+          cp build/app/outputs/flutter-apk/app-armeabi-v7a-release.apk sidkid-armv7.apk
+          cp build/app/outputs/flutter-apk/app-x86_64-release.apk sidkid-x86_64.apk
 
       - name: GitHub Release में डालें
         uses: softprops/action-gh-release@v2
         with:
           tag_name: v${{ steps.ver.outputs.name }}
-          name: SidKids v${{ steps.ver.outputs.name }}
-          files: sidkid.apk
+          name: SidKid v${{ steps.ver.outputs.name }}
+          files: |
+            sidkid.apk
+            sidkid-armv7.apk
+            sidkid-x86_64.apk
           make_latest: 'true'
 
       - uses: actions/upload-artifact@v4

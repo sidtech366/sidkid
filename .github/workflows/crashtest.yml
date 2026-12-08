@@ -3,7 +3,7 @@ name: Crash Test (emulator)
 on:
   workflow_dispatch:
   workflow_run:
-    workflows: ["Build SidKids APK"]
+    workflows: ["Build SidKid APK"]
     types: [completed]
 
 permissions:
@@ -20,7 +20,7 @@ jobs:
           sudo udevadm trigger --name-match=kvm
 
       - name: Download latest APK
-        run: curl -L -o sidkid.apk https://github.com/sidtech366/sidkid/releases/latest/download/sidkid.apk && ls -la sidkid.apk
+        run: curl -L -o sidkid.apk https://github.com/sidtech366/sidkid/releases/latest/download/sidkid-x86_64.apk && ls -la sidkid.apk
 
       - name: Manifest dump
         run: |
@@ -38,14 +38,20 @@ jobs:
             adb install -r sidkid.apk || true
             adb logcat -c || true
             adb shell monkey -p com.sidtech366.sidkid -c android.intent.category.LAUNCHER 1 || true
-            sleep 30
-            adb logcat -d > logcat_full.txt || true
+            sleep 25
             adb exec-out screencap -p > screen.png || true
+            S=$(adb shell wm size | grep -o '[0-9]*x[0-9]*' | tail -1); W=${S%x*}; H=${S#*x}; adb shell input tap $((W*3/10)) $((H*96/100)) || true
+            sleep 6
+            adb exec-out screencap -p > screen2.png || true
+            S=$(adb shell wm size | grep -o '[0-9]*x[0-9]*' | tail -1); W=${S%x*}; H=${S#*x}; adb shell input tap $((W/4)) $((H*30/100)) || true
+            sleep 6
+            adb exec-out screencap -p > screen3.png || true
+            adb logcat -d > logcat_full.txt || true
 
       - name: Save logs
         if: always()
         run: |
-          mkdir out && cp manifest.txt badging.txt logcat_full.txt screen.png out/ 2>/dev/null || true
+          mkdir out && cp manifest.txt badging.txt logcat_full.txt screen.png screen2.png screen3.png out/ 2>/dev/null || true
           grep -E "AndroidRuntime|FATAL|flutter|sidkid|Ads|E/|Exception" logcat_full.txt | tail -400 > out/logcat_important.txt 2>/dev/null || true
           cd out
           git init -q
