@@ -1,11 +1,11 @@
 {
- "latest_version_code": 3,
- "latest_version_name": "1.2.0",
+ "latest_version_code": 4,
+ "latest_version_name": "1.3.0",
  "force_update": false,
  "apk_url": "https://github.com/sidtech366/sidkid/releases/latest/download/sidkid.apk",
  "changelog": [
-  "हर अध्याय में 📖 पढ़ो नोट्स और 📚 विस्तार से पढ़ो (बोलकर सुनने की सुविधा)",
-  "पुराने वर्ज़न में नए नोट्स खाली दिख सकते हैं, इसलिए ऐप अपडेट कर लें"
+  "🎮 15 नए खेल: उड़ती चिड़िया, साँप खेल, 2048, फल पकड़ो, ईंट तोड़ो, चार मिलाओ, भूल-भुलैया, सुडोकू, चित्र बनाओ और बहुत कुछ",
+  "🏅 हर खेल में सबसे अच्छा स्कोर सेव होता है"
  ],
  "apk_url_armv7": "https://github.com/sidtech366/sidkid/releases/latest/download/sidkid-armv7.apk",
  "apk_url_x86_64": "https://github.com/sidtech366/sidkid/releases/latest/download/sidkid-x86_64.apk"
