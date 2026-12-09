@@ -1,0 +1,400 @@
+12-09 08:05:35.866  1790  3713 E TaskWorkerFactory: java.lang.NoSuchMethodException: com.android.devicelockcontroller.provision.worker.DeviceCheckInWorker.<init> [class android.content.Context, class androidx.work.WorkerParameters, interface com.google.common.util.concurrent.ListeningExecutorService]
+12-09 08:05:35.969  1471  2542 I Ads     : Parental control value is stale. Refreshing.
+12-09 08:05:35.969  1471  2542 W Ads     : Play store is not installed or the service for parental controls is not available.
+12-09 08:05:35.969  1471  2542 I Ads     : Initialized AdMob in container 23.18.18 (190800-535401451)
+12-09 08:05:36.269  1471  2541 E constellation: java.io.IOException: AUTHENTICATION_FAILED
+12-09 08:05:36.384   523   543 I ActivityTaskManager: Displayed com.sidtech366.sidkid/.MainActivity for user 0: +4s693ms
+12-09 08:05:36.384   523   543 I ActivityTaskManager: Fully drawn com.sidtech366.sidkid/.MainActivity: +4s693ms
+12-09 08:05:36.413   523  2356 I ImeTracker: com.sidtech366.sidkid:8b023382: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+12-09 08:05:36.413   523  2356 I ImeTracker: com.sidtech366.sidkid:8b023382: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-09 08:05:36.424   523  2243 D CoreBackPreview: Window{a2835e6 u0 Splash Screen com.sidtech366.sidkid EXITING}: Setting back callback null
+12-09 08:05:36.424   523   908 W InputManager-JNI: Input channel object 'a2835e6 Splash Screen com.sidtech366.sidkid (client)' was disposed without first being removed with the input manager!
+12-09 08:05:36.526  1534  1534 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=com.sidtech366.sidkid fieldId=0 fieldName=null extras=null}, false)
+12-09 08:05:36.854   849   849 I SafetyLabelChangedBroadcastReceiver: received broadcast packageName: com.sidtech366.sidkid, current user: UserHandle{0}, packageChangeEvent: NEW_INSTALL, intent user: UserHandle{0}
+12-09 08:05:37.073  3358  3783 W dtech366.sidkid: Entry not found
+12-09 08:05:37.419  3358  3846 I cr_VariationsUtils: Failed reading seed file "/data/user/0/com.sidtech366.sidkid/app_webview/variations_seed_new"
+12-09 08:05:37.421  3358  3846 I cr_VariationsUtils: Failed reading seed file "/data/user/0/com.sidtech366.sidkid/app_webview/variations_seed"
+12-09 08:05:37.447  1608  1608 I AiAiEcho: AppFetcherImplV2 updateApps package:[com.sidtech366.sidkid], userId:[0], reason:[package is added.].
+12-09 08:05:37.728   523   554 I ActivityManager: Start proc 3916:com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0/u0ai9000 for  {com.sidtech366.sidkid/org.chromium.content.app.SandboxedProcessService0:0}
+12-09 08:05:37.985   523  1710 D ConnectivityService: requestNetwork for uid/pid:10192/3358 activeRequest: null callbackRequest: 102 [NetworkRequest [ REQUEST id=103, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: com.sidtech366.sidkid UnderlyingNetworks: Null] ]] callback flags: 0 order: 2147483647
+12-09 08:05:38.026   523   762 D WifiNetworkFactory: got request NetworkRequest [ REQUEST id=103, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: com.sidtech366.sidkid UnderlyingNetworks: Null] ]
+12-09 08:05:38.107   523   762 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=103, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: com.sidtech366.sidkid UnderlyingNetworks: Null] ]
+12-09 08:05:38.107   523   762 D OemPaidWifiNetworkFactory: got request NetworkRequest [ REQUEST id=103, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: com.sidtech366.sidkid UnderlyingNetworks: Null] ]
+12-09 08:05:38.107   523   762 D MultiInternetWifiNetworkFactory: got request NetworkRequest [ REQUEST id=103, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: com.sidtech366.sidkid UnderlyingNetworks: Null] ]
+12-09 08:05:38.191   523  2243 D ConnectivityService: requestNetwork for uid/pid:10192/3358 activeRequest: null callbackRequest: 104 [NetworkRequest [ REQUEST id=105, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: com.sidtech366.sidkid UnderlyingNetworks: Null] ]] callback flags: 0 order: 2147483647
+12-09 08:05:38.192   523   762 D WifiNetworkFactory: got request NetworkRequest [ REQUEST id=105, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: com.sidtech366.sidkid UnderlyingNetworks: Null] ]
+12-09 08:05:38.192   523   762 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=105, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: com.sidtech366.sidkid UnderlyingNetworks: Null] ]
+12-09 08:05:38.192   523   762 D OemPaidWifiNetworkFactory: got request NetworkRequest [ REQUEST id=105, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: com.sidtech366.sidkid UnderlyingNetworks: Null] ]
+12-09 08:05:38.192   523   762 D MultiInternetWifiNetworkFactory: got request NetworkRequest [ REQUEST id=105, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: com.sidtech366.sidkid UnderlyingNetworks: Null] ]
+12-09 08:05:38.205  1608  1834 W AiAiAutofill: java.lang.SecurityException: caller is not user's Augmented Autofill Service
+12-09 08:05:38.227  1414  2794 E dlpn    : RuntimeException while executing runnable dlqc{qze@9b81989} with executor MoreExecutors.directExecutor()
+12-09 08:05:38.227  1414  2794 E dlpn    : java.lang.NullPointerException: Attempt to get length of null array
+12-09 08:05:38.858  1414  3651 I NearbyDiscovery: java.util.concurrent.TimeoutException: Timed out waiting for Task
+12-09 08:05:38.906  1608  1608 I AiAiEcho: AppFetcherImpl onPackageChanged com.sidtech366.sidkid.
+12-09 08:05:38.957  1608  3853 I AiAiEcho: AppIndexer Package:[com.sidtech366.sidkid] UserProfile:[0] Enabled:[true].
+12-09 08:05:38.958  1608  3853 I AiAiEcho: AppFetcherImplV2 updateApps package:[com.sidtech366.sidkid], userId:[0], reason:[package is updated.].
+12-09 08:05:39.365  4006  4111 W cr_AWNetworkFetcherTask: IOException during downloadToFile.
+12-09 08:05:39.365  4006  4111 W cr_AWNetworkFetcherTask: java.io.IOException: Cleartext HTTP traffic to edgedl.me.gvt1.com not permitted
+12-09 08:05:39.612  3358  3358 I Ads     : JS: The jsLoaded GMSG has been sent (https://googleads.g.doubleclick.net/mads/static/sdk/native/sdk-core-v40.html:1121)
+12-09 08:05:39.747  3358  4186 I Ads     : This request is sent from a test device.
+12-09 08:05:39.767  3358  4182 W ziparchive: Unable to open '/data/user/0/com.sidtech366.sidkid/cache/1782164920746.dm': No such file or directory
+12-09 08:05:39.768  3358  4182 D sv0     : File /data/user/0/com.sidtech366.sidkid/cache/1782164920746.dex not found. No need for deletion
+12-09 08:05:39.773   523  2816 D ConnectivityService: requestNetwork for uid/pid:10192/3358 activeRequest: null callbackRequest: 117 [NetworkRequest [ REQUEST id=118, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: com.sidtech366.sidkid UnderlyingNetworks: Null] ]] callback flags: 0 order: 2147483647
+12-09 08:05:39.776   523   762 D WifiNetworkFactory: got request NetworkRequest [ REQUEST id=118, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: com.sidtech366.sidkid UnderlyingNetworks: Null] ]
+12-09 08:05:39.776   523   762 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=118, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: com.sidtech366.sidkid UnderlyingNetworks: Null] ]
+12-09 08:05:39.776   523   762 D OemPaidWifiNetworkFactory: got request NetworkRequest [ REQUEST id=118, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: com.sidtech366.sidkid UnderlyingNetworks: Null] ]
+12-09 08:05:39.776   523   762 D MultiInternetWifiNetworkFactory: got request NetworkRequest [ REQUEST id=118, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: com.sidtech366.sidkid UnderlyingNetworks: Null] ]
+12-09 08:05:39.784  3807  3926 E PhenotypeFlagCommitter: java.util.concurrent.TimeoutException: Timed out waiting for Task
+12-09 08:05:39.785   523  2977 D ConnectivityService: requestNetwork for uid/pid:10192/3358 activeRequest: null callbackRequest: 119 [NetworkRequest [ REQUEST id=120, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: com.sidtech366.sidkid UnderlyingNetworks: Null] ]] callback flags: 0 order: 2147483647
+12-09 08:05:39.787   523   762 D WifiNetworkFactory: got request NetworkRequest [ REQUEST id=120, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: com.sidtech366.sidkid UnderlyingNetworks: Null] ]
+12-09 08:05:39.787   523   762 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=120, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: com.sidtech366.sidkid UnderlyingNetworks: Null] ]
+12-09 08:05:39.787   523   762 D OemPaidWifiNetworkFactory: got request NetworkRequest [ REQUEST id=120, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: com.sidtech366.sidkid UnderlyingNetworks: Null] ]
+12-09 08:05:39.787   523   762 D MultiInternetWifiNetworkFactory: got request NetworkRequest [ REQUEST id=120, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: com.sidtech366.sidkid UnderlyingNetworks: Null] ]
+12-09 08:05:39.830  3358  4183 W Ads     : Invoke Firebase method getInstance error.
+12-09 08:05:39.830  3358  4183 W Ads     : The Google Mobile Ads SDK will not integrate with Firebase. Admob/Firebase integration requires the latest Firebase SDK jar, but Firebase SDK is either missing or out of date
+12-09 08:05:39.864  3358  4179 W Ads     : Not retrying to fetch app settings
+12-09 08:05:39.876  3358  4250 W GooglePlayServicesUtil: Google Play services out of date for com.sidtech366.sidkid.  Requires 254730000 but found 231818047
+12-09 08:05:40.627  1414  3651 I NearbyDiscovery: java.util.concurrent.TimeoutException: Timed out waiting for Task
+12-09 08:05:40.684  3358  4271 D ProfileInstaller: Installing profile for com.sidtech366.sidkid
+12-09 08:05:40.837  1414  2663 W SemanticLocation: java.util.concurrent.TimeoutException: Waited 5000 milliseconds (plus 1 milliseconds, 881019 nanoseconds delay) for dlnx@7dde647[status=PENDING, info=[function=[bzrs@78ede74]]]
+12-09 08:05:40.897  1744  1744 W SnapshotHandler: java.io.FileNotFoundException: /data/user/0/com.google.android.googlequicksearchbox/files/phenotype/shared/com.google.android.libraries.notifications#com.google.android.googlequicksearchbox.pb: open failed: ENOENT (No such file or directory)
+12-09 08:05:40.897  1744  1744 W SnapshotHandler: Caused by: android.system.ErrnoException: open failed: ENOENT (No such file or directory)
+12-09 08:05:41.045  3358  3358 I Ads     : JS: The jsLoaded GMSG has been sent (https://googleads.g.doubleclick.net/mads/static/mad/sdk/native/production/sdk-core-v40-impl.js?n=true&lv=sdk_20190107_RC02:1114)
+12-09 08:05:41.050  1414  1489 E bwel    : java.util.concurrent.TimeoutException: Timed out waiting for Task
+12-09 08:05:41.117  3358  3995 I Ads     : SDK version: afma-sdk-a-v263305000.263305000.0
+12-09 08:05:41.118  3358  3995 I Ads     : HTTP timeout: 60000 milliseconds.
+12-09 08:05:41.144  1471  3250 W GCM-GMS : Failed to get registration: java.io.IOException: AUTHENTICATION_FAILED
+12-09 08:05:41.622  1744  2892 W SnapshotHandler: java.io.FileNotFoundException: /data/user/0/com.google.android.googlequicksearchbox/files/phenotype/shared/com.google.android.libraries.notifications.platform#com.google.android.googlequicksearchbox.pb: open failed: ENOENT (No such file or directory)
+12-09 08:05:41.622  1744  2892 W SnapshotHandler: Caused by: android.system.ErrnoException: open failed: ENOENT (No such file or directory)
+12-09 08:05:41.762  1414  2789 W Conscrypt: Could not set socket write timeout: java.net.SocketException: Socket closed
+12-09 08:05:41.818  1414  2789 W Conscrypt: Could not set socket write timeout: java.net.SocketException: Socket closed
+12-09 08:05:41.841  1414  3651 I NearbyDiscovery: java.util.concurrent.TimeoutException: Timed out waiting for Task
+12-09 08:05:42.140  1058  1058 E PhoneInterfaceManager: isVoNrEnabled: CommandException: com.android.internal.telephony.CommandException: REQUEST_NOT_SUPPORTED
+12-09 08:05:42.147  1058  1058 E PhoneInterfaceManager: isVoNrEnabled: CommandException: com.android.internal.telephony.CommandException: REQUEST_NOT_SUPPORTED
+12-09 08:05:42.282  3358  3358 I Ads     : JS: The jsLoaded GMSG has been sent (https://googleads.g.doubleclick.net/mads/static/sdk/native/sdk-core-v40.html:1121)
+12-09 08:05:42.440   523  1682 W FileUtils: android.system.ErrnoException: chmod failed: ENOENT (No such file or directory)
+12-09 08:05:42.510  1471  2954 W Conscrypt: Could not set socket write timeout: java.net.SocketException: Socket closed
+12-09 08:05:42.665  1471  2954 W Conscrypt: Could not set socket write timeout: java.net.SocketException: Socket closed
+12-09 08:05:42.910  1414  1492 W Conscrypt: Could not set socket write timeout: java.net.SocketException: Socket closed
+12-09 08:05:43.102  1058  1058 D CarrierSvcBindHelper: onPackageModified: com.sidtech366.sidkid
+12-09 08:05:43.136  1058  1370 D ImsResolver: maybeAddedImsService, packageName: com.sidtech366.sidkid
+12-09 08:05:43.160  1060  1097 E HardwareInfoFeatureProviderImpl: java.lang.NumberFormatException: For input string: "E"
+12-09 08:05:43.173  1414  1492 W Conscrypt: Could not set socket write timeout: java.net.SocketException: Socket closed
+12-09 08:05:43.199  1414  3651 I NearbyDiscovery: java.util.concurrent.TimeoutException: Timed out waiting for Task
+12-09 08:05:43.755  1060  1097 E SystemServiceRegistry: android.os.ServiceManager$ServiceNotFoundException: No service published for: ethernet
+12-09 08:05:43.910  1608  1608 I AiAiEcho: AppFetcherImpl onPackageChanged com.sidtech366.sidkid.
+12-09 08:05:43.910  1608  2632 I AiAiEcho: AppIndexer Package:[com.sidtech366.sidkid] UserProfile:[0] Enabled:[true].
+12-09 08:05:43.910  1608  2632 I AiAiEcho: AppFetcherImplV2 updateApps package:[com.sidtech366.sidkid], userId:[0], reason:[package is updated.].
+12-09 08:05:43.918  1414  3593 W Looper  : java.lang.RuntimeException: Handler (acdu) {d1dba82} sendMessageAtTime() called with no mQueue
+12-09 08:05:43.920  1414  3593 W Looper  : java.lang.RuntimeException: Handler (acdu) {d1dba82} sendMessageAtTime() called with no mQueue
+12-09 08:05:43.925  1414  3593 W Looper  : java.lang.RuntimeException: Handler (acdu) {d1dba82} sendMessageAtTime() called with no mQueue
+12-09 08:05:43.928  1414  3593 W Looper  : java.lang.RuntimeException: Handler (acdu) {d1dba82} sendMessageAtTime() called with no mQueue
+12-09 08:05:43.928  1414  3593 W Looper  : java.lang.RuntimeException: Handler (acdu) {d1dba82} sendMessageAtTime() called with no mQueue
+12-09 08:05:43.928  1414  3593 W Looper  : java.lang.RuntimeException: Handler (acdu) {d1dba82} sendMessageAtTime() called with no mQueue
+12-09 08:05:43.929  1471  3250 W GCM-GMS : Failed to get direct boot token: java.io.IOException: AUTHENTICATION_FAILED
+12-09 08:05:44.164  1471  3763 I BlockstoreStorage: Clearing Blockstore Data for package com.sidtech366.sidkid [CONTEXT service_id=258 ]
+12-09 08:05:44.456  1600  2329 W ModernMediaScanner: android.database.sqlite.SQLiteConstraintException: UNIQUE constraint failed: files._data (code 2067 SQLITE_CONSTRAINT_UNIQUE)
+12-09 08:05:45.215  4471  4591 W BugleRcs: android.content.pm.PackageManager$NameNotFoundException: com.google.android.ims
+12-09 08:05:46.497  1471  1513 W Conscrypt: Could not set socket write timeout: java.net.SocketException: Socket closed
+12-09 08:05:46.536  1471  1513 W Conscrypt: Could not set socket write timeout: java.net.SocketException: Socket closed
+12-09 08:05:46.584  1471  1519 W Conscrypt: Could not set socket write timeout: java.net.SocketException: Socket closed
+12-09 08:05:46.663  1471  1519 W Conscrypt: Could not set socket write timeout: java.net.SocketException: Socket closed
+12-09 08:05:46.677  1414  1490 I SemanticLocation: java.io.FileNotFoundException: /data/user/0/com.google.android.gms/files/default_model_bundle_metadata.pb: open failed: ENOENT (No such file or directory)
+12-09 08:05:46.677  1414  1490 I SemanticLocation: Caused by: android.system.ErrnoException: open failed: ENOENT (No such file or directory)
+12-09 08:05:46.736  1414  1490 I SemanticLocation: java.io.FileNotFoundException: /data/user/0/com.google.android.gms/files/model_bundle_metadata.pb: open failed: ENOENT (No such file or directory)
+12-09 08:05:46.736  1414  1490 I SemanticLocation: Caused by: android.system.ErrnoException: open failed: ENOENT (No such file or directory)
+12-09 08:05:46.847  1414  1490 I SemanticLocation: java.io.FileNotFoundException: /data/user/0/com.google.android.gms/files/model_bundle_metadata.pb: open failed: ENOENT (No such file or directory)
+12-09 08:05:46.847  1414  1490 I SemanticLocation: Caused by: android.system.ErrnoException: open failed: ENOENT (No such file or directory)
+12-09 08:05:47.428  1471  4553 I ModuleSetMgr: Computing pending module set with APKs: [[AdsFdrDynamite.integ:231004600100000], [Cronetdynamite:231818190800], [Dynamiteloader:231818190000], [Dynamitemodulesa:231818190000], [Dynamitemodulesc:231818190000], [Googlecertificates:231818190000], [Mapsdynamite:231818190000], [Measurementdynamite:231818190000]]
+12-09 08:05:47.532  1471  4553 W PackageParser: Unknown element under <manifest>: queries at /data/user_de/0/com.google.android.gms/app_chimera/m/00000000/AdsDynamite.apk Binary XML file line #15
+12-09 08:05:47.607  1471  3185 I ModuleSetMgr: Computing pending module set with APKs: [[AdsFdrDynamite.integ:231004600100000], [Cronetdynamite:231818190800], [Dynamiteloader:231818190000], [Dynamitemodulesa:231818190000], [Dynamitemodulesc:231818190000], [Googlecertificates:231818190000], [Mapsdynamite:231818190000], [Measurementdynamite:231818190000]]
+12-09 08:05:47.643  1471  3185 W PackageParser: Unknown element under <manifest>: queries at /data/user_de/0/com.google.android.gms/app_chimera/m/00000000/AdsDynamite.apk Binary XML file line #15
+12-09 08:05:47.770   523  2150 E RecoverySnapshotStorage: java.io.FileNotFoundException: /data/system/recoverablekeystore/snapshots/10132.xml: open failed: ENOENT (No such file or directory)
+12-09 08:05:47.770   523  2150 E RecoverySnapshotStorage: Caused by: android.system.ErrnoException: open failed: ENOENT (No such file or directory)
+12-09 08:05:47.955   523  2150 E RecoverySnapshotStorage: java.io.FileNotFoundException: /data/system/recoverablekeystore/snapshots/10132.xml: open failed: ENOENT (No such file or directory)
+12-09 08:05:47.955   523  2150 E RecoverySnapshotStorage: Caused by: android.system.ErrnoException: open failed: ENOENT (No such file or directory)
+12-09 08:05:47.959  1471  4556 W RecoverableKeyStoreGms: [WrappingKeyManager] InternalRecoveryServiceException during wrapping key generation [CONTEXT service_id=172 ]
+12-09 08:05:47.959  1471  4556 W RecoverableKeyStoreGms: android.security.keystore.recovery.InternalRecoveryServiceException: Failed to import secret key.
+12-09 08:05:47.959  1471  4556 W RecoverableKeyStoreGms: 	at android.security.keystore.recovery.RecoveryController.wrapUnexpectedServiceSpecificException(RecoveryController.java:783)
+12-09 08:05:47.959  1471  4556 W RecoverableKeyStoreGms: Caused by: android.os.ServiceSpecificException: Failed to import secret key. (code 22)
+12-09 08:05:47.959  1471  4556 W RecoverableKeyStoreGms: 	at android.os.Parcel.createExceptionOrNull(Parcel.java:3071)
+12-09 08:05:47.959  1471  4556 W RecoverableKeyStoreGms: 	at android.os.Parcel.createException(Parcel.java:3041)
+12-09 08:05:47.959  1471  4556 W RecoverableKeyStoreGms: 	at android.os.Parcel.readException(Parcel.java:3024)
+12-09 08:05:47.959  1471  4556 W RecoverableKeyStoreGms: 	at android.os.Parcel.readException(Parcel.java:2966)
+12-09 08:05:48.003  1471  4556 E Vision  : Couldn't read checkbot setting: android.provider.Settings$SettingNotFoundException: multi_cb
+12-09 08:05:48.210  1414  3957 W NetworkScheduler: java.lang.IllegalArgumentException: Only the following extra parameter types are supported: Integer, Long, Double, String, Boolean, and nested Bundles with the same restrictions.
+12-09 08:05:48.231  1414  2806 W Conscrypt: Could not set socket write timeout: java.net.SocketException: Socket closed
+12-09 08:05:48.276  1414  2806 W Conscrypt: Could not set socket write timeout: java.net.SocketException: Socket closed
+12-09 08:05:48.413  1471  3764 W PhenotypeRegOp: java.util.concurrent.TimeoutException: Timed out waiting for Task
+12-09 08:05:48.450  1471  4356 I Ads     : Initialized AdMob in container 23.18.18 (190800-535401451)
+12-09 08:05:48.511   523  2150 E RecoverySnapshotStorage: java.io.FileNotFoundException: /data/system/recoverablekeystore/snapshots/10132.xml: open failed: ENOENT (No such file or directory)
+12-09 08:05:48.511   523  2150 E RecoverySnapshotStorage: Caused by: android.system.ErrnoException: open failed: ENOENT (No such file or directory)
+12-09 08:05:48.514  1471  4356 W RecoverableKeyStoreGms: [WrappingKeyManager] InternalRecoveryServiceException during wrapping key generation [CONTEXT service_id=172 ]
+12-09 08:05:48.514  1471  4356 W RecoverableKeyStoreGms: android.security.keystore.recovery.InternalRecoveryServiceException: Failed to import secret key.
+12-09 08:05:48.514  1471  4356 W RecoverableKeyStoreGms: 	at android.security.keystore.recovery.RecoveryController.wrapUnexpectedServiceSpecificException(RecoveryController.java:783)
+12-09 08:05:48.514  1471  4356 W RecoverableKeyStoreGms: Caused by: android.os.ServiceSpecificException: Failed to import secret key. (code 22)
+12-09 08:05:48.514  1471  4356 W RecoverableKeyStoreGms: 	at android.os.Parcel.createExceptionOrNull(Parcel.java:3071)
+12-09 08:05:48.514  1471  4356 W RecoverableKeyStoreGms: 	at android.os.Parcel.createException(Parcel.java:3041)
+12-09 08:05:48.514  1471  4356 W RecoverableKeyStoreGms: 	at android.os.Parcel.readException(Parcel.java:3024)
+12-09 08:05:48.514  1471  4356 W RecoverableKeyStoreGms: 	at android.os.Parcel.readException(Parcel.java:2966)
+12-09 08:05:48.530  1414  1474 E enyj    : java.lang.RuntimeException: ManagedChannel allocation site
+12-09 08:05:48.569  1414  3957 W Conscrypt: Could not set socket write timeout: java.net.SocketException: Socket closed
+12-09 08:05:48.591  1414  3957 W Conscrypt: Could not set socket write timeout: java.net.SocketException: Socket closed
+12-09 08:05:48.948  1471  3175 E enyj    : java.lang.RuntimeException: ManagedChannel allocation site
+12-09 08:05:48.948  1471  3175 E enyj    : java.lang.RuntimeException: ManagedChannel allocation site
+12-09 08:05:49.371  1471  4552 W PeoplePU: java.lang.IllegalArgumentException: Unknown component: ComponentInfo{com.google.android.syncadapters.contacts/com.google.android.syncadapters.contacts.ProxyGalProvider}
+12-09 08:05:49.371  1471  4552 W PeoplePU: 	at android.os.Parcel.createExceptionOrNull(Parcel.java:3061)
+12-09 08:05:49.371  1471  4552 W PeoplePU: 	at android.os.Parcel.createException(Parcel.java:3041)
+12-09 08:05:49.371  1471  4552 W PeoplePU: 	at android.os.Parcel.readException(Parcel.java:3024)
+12-09 08:05:49.371  1471  4552 W PeoplePU: 	at android.os.Parcel.readException(Parcel.java:2966)
+12-09 08:05:49.371  1471  4552 W PeoplePU: Caused by: android.os.RemoteException: Remote stack trace:
+12-09 08:05:49.381  1471  4555 W PeoplePU: android.content.pm.PackageManager$NameNotFoundException: ComponentInfo{com.google.android.gms/com.google.android.gms.people.sync.focus.ContactsSyncAdapterService}
+12-09 08:05:49.613  1471  1519 W Conscrypt: Could not set socket write timeout: java.net.SocketException: Socket closed
+12-09 08:05:49.633  1471  1519 W Conscrypt: Could not set socket write timeout: java.net.SocketException: Socket closed
+12-09 08:05:50.130  1414  4718 I SemanticLocation: java.io.FileNotFoundException: /data/user/0/com.google.android.gms/files/model_bundle_metadata.pb: open failed: ENOENT (No such file or directory)
+12-09 08:05:50.130  1414  4718 I SemanticLocation: Caused by: android.system.ErrnoException: open failed: ENOENT (No such file or directory)
+12-09 08:05:50.219  1471  4758 I ModuleSetMgr: Computing pending module set with APKs: [[AdsFdrDynamite.integ:231004600100000], [Cronetdynamite:231818190800], [Dynamiteloader:231818190000], [Dynamitemodulesa:231818190000], [Dynamitemodulesc:231818190000], [Googlecertificates:231818190000], [Mapsdynamite:231818190000], [Measurementdynamite:231818190000]]
+12-09 08:05:50.253  1471  4758 W PackageParser: Unknown element under <manifest>: queries at /data/user_de/0/com.google.android.gms/app_chimera/m/00000000/AdsDynamite.apk Binary XML file line #15
+12-09 08:05:50.284  1414  4718 I SemanticLocation: java.io.FileNotFoundException: /data/user/0/com.google.android.gms/files/model_bundle_metadata.pb: open failed: ENOENT (No such file or directory)
+12-09 08:05:50.284  1414  4718 I SemanticLocation: Caused by: android.system.ErrnoException: open failed: ENOENT (No such file or directory)
+12-09 08:05:50.424   523  2381 E RecoverySnapshotStorage: java.io.FileNotFoundException: /data/system/recoverablekeystore/snapshots/10132.xml: open failed: ENOENT (No such file or directory)
+12-09 08:05:50.424   523  2381 E RecoverySnapshotStorage: Caused by: android.system.ErrnoException: open failed: ENOENT (No such file or directory)
+12-09 08:05:50.458  1471  3764 W RecoverableKeyStoreGms: [WrappingKeyManager] InternalRecoveryServiceException during wrapping key generation [CONTEXT service_id=172 ]
+12-09 08:05:50.458  1471  3764 W RecoverableKeyStoreGms: android.security.keystore.recovery.InternalRecoveryServiceException: Failed to import secret key.
+12-09 08:05:50.458  1471  3764 W RecoverableKeyStoreGms: 	at android.security.keystore.recovery.RecoveryController.wrapUnexpectedServiceSpecificException(RecoveryController.java:783)
+12-09 08:05:50.458  1471  3764 W RecoverableKeyStoreGms: Caused by: android.os.ServiceSpecificException: Failed to import secret key. (code 22)
+12-09 08:05:50.458  1471  3764 W RecoverableKeyStoreGms: 	at android.os.Parcel.createExceptionOrNull(Parcel.java:3071)
+12-09 08:05:50.458  1471  3764 W RecoverableKeyStoreGms: 	at android.os.Parcel.createException(Parcel.java:3041)
+12-09 08:05:50.458  1471  3764 W RecoverableKeyStoreGms: 	at android.os.Parcel.readException(Parcel.java:3024)
+12-09 08:05:50.458  1471  3764 W RecoverableKeyStoreGms: 	at android.os.Parcel.readException(Parcel.java:2966)
+12-09 08:05:50.503  1471  3175 I ModuleSetMgr: Computing pending module set with APKs: [[AdsFdrDynamite.integ:231004600100000], [Cronetdynamite:231818190800], [Dynamiteloader:231818190000], [Dynamitemodulesa:231818190000], [Dynamitemodulesc:231818190000], [Googlecertificates:231818190000], [Mapsdynamite:231818190000], [Measurementdynamite:231818190000]]
+12-09 08:05:50.526  1471  3175 W PackageParser: Unknown element under <manifest>: queries at /data/user_de/0/com.google.android.gms/app_chimera/m/00000000/AdsDynamite.apk Binary XML file line #15
+12-09 08:05:50.684  1471  3763 E PhenotypeFlagCommitter: java.util.concurrent.TimeoutException: Timed out waiting for Task
+12-09 08:05:50.893  1414  2789 W NetworkScheduler: java.lang.IllegalArgumentException: Only the following extra parameter types are supported: Integer, Long, Double, String, Boolean, and nested Bundles with the same restrictions.
+12-09 08:05:51.241  1471  4723 E PhenotypeFlagCommitter: java.util.concurrent.TimeoutException: Timed out waiting for Task
+12-09 08:05:51.298  1600  2329 W ModernMediaScanner: android.database.sqlite.SQLiteConstraintException: UNIQUE constraint failed: files._data (code 2067 SQLITE_CONSTRAINT_UNIQUE)
+12-09 08:05:51.298  1600  2329 W ModernMediaScanner: android.database.sqlite.SQLiteConstraintException: UNIQUE constraint failed: files._data (code 2067 SQLITE_CONSTRAINT_UNIQUE)
+12-09 08:05:51.525  1471  1519 W Conscrypt: Could not set socket write timeout: java.net.SocketException: Socket closed
+12-09 08:05:51.577  1471  1519 W Conscrypt: Could not set socket write timeout: java.net.SocketException: Socket closed
+12-09 08:05:52.554  1600  2329 W ModernMediaScanner: android.database.sqlite.SQLiteConstraintException: UNIQUE constraint failed: files._data (code 2067 SQLITE_CONSTRAINT_UNIQUE)
+12-09 08:05:52.611  1600  1781 W MediaProvider: java.io.IOException: Failed to update quota type for /storage/emulated/0/Android
+12-09 08:05:52.613  1600  1781 W MediaProvider: java.io.IOException: Failed to update quota type for /storage/emulated/0/Android/media
+12-09 08:05:53.194  1414  1491 W AsyncOperation: OperationException[Status{statusCode=Stale snapshot for com.google.android.libraries.search.device#com.google.android.tts(change count changed - expected 1  but was 0), resolution=null}]
+12-09 08:05:53.273  1414  1494 W AsyncOperation: OperationException[Status{statusCode=unknown status code: 29503, resolution=null}]
+12-09 08:05:53.629  1744  2195 W CorpusConfigHelper: android.util.MalformedJsonException: Use JsonReader.setLenient(true) to accept malformed JSON at line 123 column 2
+12-09 08:05:53.712  1629  1629 E VS.BluetoothShim: java.lang.NoSuchMethodException: android.bluetooth.BluetoothHeadset.startScoUsingVirtualVoiceCall [class android.bluetooth.BluetoothDevice]
+12-09 08:05:54.053  1060  1082 W SliceDataConverter: java.lang.IllegalStateException: Invalid preference controller: com.android.settings.applications.credentials.CredentialManagerPreferenceController
+12-09 08:05:54.053  1060  1082 W SliceDataConverter: Caused by: java.lang.reflect.InvocationTargetException
+12-09 08:05:54.053  1060  1082 W SliceDataConverter: Caused by: java.lang.RuntimeException: Can't create handler inside thread Thread[binder:1060_2,5,main] that has not called Looper.prepare()
+12-09 08:05:54.060  1060  1082 W SliceDataConverter: java.lang.IllegalStateException: Invalid preference controller: com.android.settings.fuelgauge.batteryusage.BatteryChartPreferenceController
+12-09 08:05:54.060  1060  1082 W SliceDataConverter: Caused by: java.lang.NoSuchMethodException: com.android.settings.fuelgauge.batteryusage.BatteryChartPreferenceController.<init> [class android.content.Context, class java.lang.String]
+12-09 08:05:54.061  1060  1082 W SliceDataConverter: java.lang.IllegalStateException: Invalid preference controller: com.android.settings.network.telephony.CallsDefaultSubscriptionController
+12-09 08:05:54.061  1060  1082 W SliceDataConverter: Caused by: java.lang.NoSuchMethodException: com.android.settings.network.telephony.CallsDefaultSubscriptionController.<init> [class android.content.Context, class java.lang.String]
+12-09 08:05:54.070  1060  1082 E SystemServiceRegistry: android.os.ServiceManager$ServiceNotFoundException: No service published for: ethernet
+12-09 08:05:54.077  1060  1082 W SliceDataConverter: java.lang.IllegalStateException: Invalid preference controller: com.android.settings.applications.appinfo.ManageAppLocalePreferenceController
+12-09 08:05:54.077  1060  1082 W SliceDataConverter: Caused by: java.lang.ClassNotFoundException: com.android.settings.applications.appinfo.ManageAppLocalePreferenceController
+12-09 08:05:54.077  1060  1082 W SliceDataConverter: Caused by: java.lang.ClassNotFoundException: com.android.settings.applications.appinfo.ManageAppLocalePreferenceController
+12-09 08:05:54.084  1060  1082 E HardwareInfoFeatureProviderImpl: java.lang.NumberFormatException: For input string: "E"
+12-09 08:05:54.085  1060  1082 W SliceDataConverter: java.lang.IllegalStateException: Invalid preference controller: com.android.settings.network.telephony.CallsDefaultSubscriptionController
+12-09 08:05:54.085  1060  1082 W SliceDataConverter: Caused by: java.lang.NoSuchMethodException: com.android.settings.network.telephony.CallsDefaultSubscriptionController.<init> [class android.content.Context, class java.lang.String]
+12-09 08:05:54.093  1060  1082 W SliceDataConverter: java.lang.IllegalStateException: Invalid preference controller: com.android.settings.accessibility.VibrationMainSwitchPreferenceController
+12-09 08:05:54.093  1060  1082 W SliceDataConverter: Caused by: java.lang.reflect.InvocationTargetException
+12-09 08:05:54.093  1060  1082 W SliceDataConverter: Caused by: java.lang.RuntimeException: Can't create handler inside thread Thread[binder:1060_2,5,main] that has not called Looper.prepare()
+12-09 08:05:54.095  1060  1082 W SliceDataConverter: java.lang.IllegalStateException: Invalid preference controller: com.android.settings.applications.appinfo.ManageAppLocalePreferenceController
+12-09 08:05:54.095  1060  1082 W SliceDataConverter: Caused by: java.lang.ClassNotFoundException: com.android.settings.applications.appinfo.ManageAppLocalePreferenceController
+12-09 08:05:54.095  1060  1082 W SliceDataConverter: Caused by: java.lang.ClassNotFoundException: com.android.settings.applications.appinfo.ManageAppLocalePreferenceController
+12-09 08:05:54.098  1060  1082 W SliceDataConverter: java.lang.IllegalStateException: Invalid preference controller: com.android.settings.development.DevelopmentMemtagFooterPreferenceController
+12-09 08:05:54.098  1060  1082 W SliceDataConverter: Caused by: java.lang.ClassNotFoundException: com.android.settings.development.DevelopmentMemtagFooterPreferenceController
+12-09 08:05:54.098  1060  1082 W SliceDataConverter: Caused by: java.lang.ClassNotFoundException: com.android.settings.development.DevelopmentMemtagFooterPreferenceController
+12-09 08:05:54.100  1060  1082 W SliceDataConverter: java.lang.IllegalStateException: Invalid preference controller: com.android.settings.network.NetworkProviderSimsCategoryController
+12-09 08:05:54.100  1060  1082 W SliceDataConverter: Caused by: java.lang.NoSuchMethodException: com.android.settings.network.NetworkProviderSimsCategoryController.<init> [class android.content.Context, class java.lang.String]
+12-09 08:05:54.365  1060  4404 D SettingsSliceProvider: java.lang.IllegalStateException: Invalid Slices key from path: wifi_calling
+12-09 08:05:55.978  1744  2271 E cr_CronetUrlRequestContext: Exception in upload method
+12-09 08:05:56.394  1414  1494 W AsyncOperation: OperationException[Status{statusCode=Stale snapshot for com.google.android.googlequicksearchbox(change count changed - expected 2  but was 1), resolution=null}]
+12-09 08:05:56.418  1744  2195 W CorpusConfigHelper: android.util.MalformedJsonException: Use JsonReader.setLenient(true) to accept malformed JSON at line 123 column 2
+12-09 08:05:56.672  1744  2194 W CorpusConfigHelper: android.util.MalformedJsonException: Use JsonReader.setLenient(true) to accept malformed JSON at line 123 column 2
+12-09 08:05:56.995  4471  4591 W RcsClientLib: java.lang.IllegalStateException: JibeService Not Initialized
+12-09 08:05:56.995  4471  4591 W RcsClientLib: 	at android.os.Parcel.createExceptionOrNull(Parcel.java:3065)
+12-09 08:05:56.995  4471  4591 W RcsClientLib: 	at android.os.Parcel.createException(Parcel.java:3041)
+12-09 08:05:56.995  4471  4591 W RcsClientLib: 	at android.os.Parcel.readException(Parcel.java:3024)
+12-09 08:05:56.995  4471  4591 W RcsClientLib: 	at android.os.Parcel.readException(Parcel.java:2966)
+12-09 08:05:56.995  4471  4591 W RcsClientLib: 	at com.google.android.aidl.BaseProxy.transactAndReadExceptionReturnVoid(PG:3)
+12-09 08:05:58.185  1414  1494 W AsyncOperation: OperationException[Status{statusCode=Stale snapshot for com.google.android.gms.clearcut_client#com.google.android.inputmethod.latin(change count changed - expected 2  but was 1), resolution=null}]
+12-09 08:05:59.067   523   543 V WindowManager:     info={id=7 t=TO_FRONT f=0x80 trk=0 r=[0@Point(0, 0)] c=[{WCT{RemoteToken{f7b6c70 Task{cea5dc2 #1 type=home}}} m=TO_FRONT f=SHOW_WALLPAPER|MOVE_TO_TOP leash=Surface(name=Task=1)/@0x6dccd13 sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0},{WCT{RemoteToken{12db422 Task{43ac399 #8 type=standard I=com.sidtech366.sidkid/.MainActivity}}} m=TO_BACK f=NONE leash=Surface(name=Task=8)/@0xadfe496 sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0},{null m=TO_FRONT f=IS_WALLPAPER leash=Surface(name=WallpaperWindowToken{e31828d token=android.os.Binder@6bc9724})/@0xdb94259 sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0}]}
+12-09 08:05:59.288  1414  1494 W AsyncOperation: OperationException[Status{statusCode=Stale snapshot for com.google.android.inputmethod.latin#com.google.android.inputmethod.latin(change count changed - expected 2  but was 1), resolution=null}]
+12-09 08:06:00.402  1744  2182 W CorpusConfigHelper: android.util.MalformedJsonException: Use JsonReader.setLenient(true) to accept malformed JSON at line 123 column 2
+12-09 08:06:01.811  1744  2195 W CorpusConfigHelper: android.util.MalformedJsonException: Use JsonReader.setLenient(true) to accept malformed JSON at line 123 column 2
+12-09 08:06:02.185  1414  2653 W Conscrypt: Could not set socket write timeout: java.net.SocketException: Socket closed
+12-09 08:06:02.233  1414  2653 W Conscrypt: Could not set socket write timeout: java.net.SocketException: Socket closed
+12-09 08:06:02.608  4471  4590 E ctbc    : RuntimeException while executing runnable ctdz{cnpz@7133659} with executor MoreExecutors.directExecutor()
+12-09 08:06:02.608  4471  4590 E ctbc    : java.lang.NullPointerException: Attempt to read from field 'java.lang.String cayk.b' on a null object reference in method 'void ccdw.b(java.lang.Object)'
+12-09 08:06:02.608  4471  4590 E ctbc    : RuntimeException while executing runnable ctdz{cnpz@fc0eaff} with executor MoreExecutors.directExecutor()
+12-09 08:06:02.608  4471  4590 E ctbc    : java.lang.NullPointerException: Attempt to read from field 'java.lang.String cayk.b' on a null object reference in method 'void ccdw.b(java.lang.Object)'
+12-09 08:06:02.608  4471  4590 E ctbc    : RuntimeException while executing runnable ctdz{cnpz@ab7df15} with executor MoreExecutors.directExecutor()
+12-09 08:06:02.608  4471  4590 E ctbc    : java.lang.NullPointerException: Attempt to read from field 'java.lang.String cayk.b' on a null object reference in method 'void ccdw.b(java.lang.Object)'
+12-09 08:06:02.608  4471  4590 E ctbc    : RuntimeException while executing runnable ctdz{cnpz@ac3381b} with executor MoreExecutors.directExecutor()
+12-09 08:06:02.608  4471  4590 E ctbc    : java.lang.NullPointerException: Attempt to read from field 'java.lang.String cayk.b' on a null object reference in method 'void ccdw.b(java.lang.Object)'
+12-09 08:06:02.608  4471  4590 E ctbc    : RuntimeException while executing runnable ctdz{cnpz@4c45791} with executor MoreExecutors.directExecutor()
+12-09 08:06:02.608  4471  4590 E ctbc    : java.lang.NullPointerException: Attempt to read from field 'java.lang.String cayk.b' on a null object reference in method 'void ccdw.b(java.lang.Object)'
+12-09 08:06:02.608  4471  4590 E ctbc    : RuntimeException while executing runnable ctdz{cnpz@d33af7} with executor MoreExecutors.directExecutor()
+12-09 08:06:02.608  4471  4590 E ctbc    : java.lang.NullPointerException: Attempt to read from field 'java.lang.String cayk.b' on a null object reference in method 'void ccdw.b(java.lang.Object)'
+12-09 08:06:02.608  4471  4590 E ctbc    : RuntimeException while executing runnable ctdz{cnpz@a45dbcd} with executor MoreExecutors.directExecutor()
+12-09 08:06:02.608  4471  4590 E ctbc    : java.lang.NullPointerException: Attempt to read from field 'java.lang.String cayk.b' on a null object reference in method 'void ccdw.b(java.lang.Object)'
+12-09 08:06:02.609  4471  4590 E ctbc    : RuntimeException while executing runnable ctdz{cnpz@2768f93} with executor MoreExecutors.directExecutor()
+12-09 08:06:02.609  4471  4590 E ctbc    : java.lang.NullPointerException: Attempt to read from field 'java.lang.String cayk.b' on a null object reference in method 'void ccdw.b(java.lang.Object)'
+12-09 08:06:02.644  4471  5083 E ctbc    : RuntimeException while executing runnable ctdz{cnpz@5b28383} with executor MoreExecutors.directExecutor()
+12-09 08:06:02.644  4471  5083 E ctbc    : java.lang.NullPointerException: Attempt to read from field 'java.lang.String cayk.b' on a null object reference in method 'void ccdw.b(java.lang.Object)'
+12-09 08:06:02.644  4471  5083 E ctbc    : RuntimeException while executing runnable ctdz{cnpz@c16d539} with executor MoreExecutors.directExecutor()
+12-09 08:06:02.644  4471  5083 E ctbc    : java.lang.NullPointerException: Attempt to read from field 'java.lang.String cayk.b' on a null object reference in method 'void ccdw.b(java.lang.Object)'
+12-09 08:06:02.644  4471  5083 E ctbc    : RuntimeException while executing runnable ctdz{cnpz@58fd4df} with executor MoreExecutors.directExecutor()
+12-09 08:06:02.644  4471  5083 E ctbc    : java.lang.NullPointerException: Attempt to read from field 'java.lang.String cayk.b' on a null object reference in method 'void ccdw.b(java.lang.Object)'
+12-09 08:06:02.644  4471  5083 E ctbc    : RuntimeException while executing runnable ctdz{cnpz@5068bf5} with executor MoreExecutors.directExecutor()
+12-09 08:06:02.644  4471  5083 E ctbc    : java.lang.NullPointerException: Attempt to read from field 'java.lang.String cayk.b' on a null object reference in method 'void ccdw.b(java.lang.Object)'
+12-09 08:06:02.645  4471  5083 E ctbc    : RuntimeException while executing runnable ctdz{cnpz@ec6dffb} with executor MoreExecutors.directExecutor()
+12-09 08:06:02.645  4471  5083 E ctbc    : java.lang.NullPointerException: Attempt to read from field 'java.lang.String cayk.b' on a null object reference in method 'void ccdw.b(java.lang.Object)'
+12-09 08:06:02.645  4471  5083 E ctbc    : RuntimeException while executing runnable ctdz{cnpz@900f271} with executor MoreExecutors.directExecutor()
+12-09 08:06:02.645  4471  5083 E ctbc    : java.lang.NullPointerException: Attempt to read from field 'java.lang.String cayk.b' on a null object reference in method 'void ccdw.b(java.lang.Object)'
+12-09 08:06:02.645  4471  5083 E ctbc    : RuntimeException while executing runnable ctdz{cnpz@49980d7} with executor MoreExecutors.directExecutor()
+12-09 08:06:02.645  4471  5083 E ctbc    : java.lang.NullPointerException: Attempt to read from field 'java.lang.String cayk.b' on a null object reference in method 'void ccdw.b(java.lang.Object)'
+12-09 08:06:02.645  4471  5083 E ctbc    : RuntimeException while executing runnable ctdz{cnpz@46144ad} with executor MoreExecutors.directExecutor()
+12-09 08:06:02.645  4471  5083 E ctbc    : java.lang.NullPointerException: Attempt to read from field 'java.lang.String cayk.b' on a null object reference in method 'void ccdw.b(java.lang.Object)'
+12-09 08:06:03.594  1744  2195 W CorpusConfigHelper: android.util.MalformedJsonException: Use JsonReader.setLenient(true) to accept malformed JSON at line 123 column 2
+12-09 08:06:03.887  1608  1834 E AmbientMusicServiceMana: oxe: java.lang.reflect.InvocationTargetException
+12-09 08:06:03.887  1608  1834 E AmbientMusicServiceMana: Caused by: java.lang.reflect.InvocationTargetException
+12-09 08:06:03.887  1608  1834 E AmbientMusicServiceMana: Caused by: java.lang.IllegalStateException: No underlying SoundTriggerModule available
+12-09 08:06:04.195  1060  4313 E HardwareInfoFeatureProviderImpl: java.lang.NumberFormatException: For input string: "E"
+12-09 08:06:04.339  1534  1534 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=com.sidtech366.sidkid fieldId=0 fieldName=null extras=null}, true)
+12-09 08:06:04.438  1534  1534 I KeyboardDefManager: java.util.concurrent.CancellationException: Task was cancelled.
+12-09 08:06:04.652  1744  2182 W CorpusConfigHelper: android.util.MalformedJsonException: Use JsonReader.setLenient(true) to accept malformed JSON at line 123 column 2
+12-09 08:06:04.696   523  2977 I WindowManager: finishDrawing of orientation change: Window{60624f0 u0 com.sidtech366.sidkid/com.sidtech366.sidkid.MainActivity} 451ms
+12-09 08:06:04.712   523   543 V WindowManager:     info={id=8 t=CHANGE f=0x0 trk=0 r=[0@Point(0, 0)] c=[{WCT{RemoteToken{12db422 Task{43ac399 #8 type=standard I=com.sidtech366.sidkid/.MainActivity}}} m=CHANGE f=NONE p=WCT{RemoteToken{90ac8e2 DefaultTaskDisplayArea@8394843}} leash=Surface(name=Task=8)/@0xadfe496 sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 640, 320) d=0 r=0->1:0},{WCT{RemoteToken{90ac8e2 DefaultTaskDisplayArea@8394843}} m=CHANGE f=NONE p=WCT{RemoteToken{3989473 Display{#0 state=ON size=640x320 ROTATION_90}}} leash=Surface(name=DefaultTaskDisplayArea)/@0xe900002 sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 640, 320) d=0 r=0->1:-1},{WCT{RemoteToken{3989473 Display{#0 state=ON size=640x320 ROTATION_90}}} m=CHANGE f=IS_DISPLAY leash=Surface(name=WindowedMagnification:0:31)/@0x97d41fe sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 640, 320) d=0 r=0->1:-1}]}
+12-09 08:06:04.819  1010  1032 E SystemServiceRegistry: android.os.ServiceManager$ServiceNotFoundException: No service published for: ethernet
+12-09 08:06:04.972  1744  2194 W CorpusConfigHelper: android.util.MalformedJsonException: Use JsonReader.setLenient(true) to accept malformed JSON at line 123 column 2
+12-09 08:06:05.674   523  2187 W WifiService: Permission violation - getConfiguredNetworks not allowed for uid=10118, packageName=com.google.android.settings.intelligence, reason=java.lang.SecurityException: UID 10118 has no location permission
+12-09 08:06:05.801  1744  2194 W CorpusConfigHelper: android.util.MalformedJsonException: Use JsonReader.setLenient(true) to accept malformed JSON at line 123 column 2
+12-09 08:06:06.312  1058  1058 E PhoneInterfaceManager: isVoNrEnabled: CommandException: com.android.internal.telephony.CommandException: REQUEST_NOT_SUPPORTED
+12-09 08:06:06.312  1058  1058 E PhoneInterfaceManager: isVoNrEnabled: CommandException: com.android.internal.telephony.CommandException: REQUEST_NOT_SUPPORTED
+12-09 08:06:06.483  1060  4312 E HardwareInfoFeatureProviderImpl: java.lang.NumberFormatException: For input string: "E"
+12-09 08:06:06.518  1060  4312 E SystemServiceRegistry: android.os.ServiceManager$ServiceNotFoundException: No service published for: ethernet
+12-09 08:06:06.586  1060  4312 E JavaBinder: *** Uncaught remote exception! Exceptions are not yet supported across processes. Client PID 4266 UID 10118.
+12-09 08:06:06.586  1060  4312 E JavaBinder: android.database.StaleDataException: Attempted to access a cursor after it has been closed.
+12-09 08:06:06.815  1744  2194 W CorpusConfigHelper: android.util.MalformedJsonException: Use JsonReader.setLenient(true) to accept malformed JSON at line 123 column 2
+12-09 08:06:07.030  1744  2193 W CorpusConfigHelper: android.util.MalformedJsonException: Use JsonReader.setLenient(true) to accept malformed JSON at line 123 column 2
+12-09 08:06:07.265  1744  2182 W CorpusConfigHelper: android.util.MalformedJsonException: Use JsonReader.setLenient(true) to accept malformed JSON at line 123 column 2
+12-09 08:06:07.270  1060  5158 E HardwareInfoFeatureProviderImpl: java.lang.NumberFormatException: For input string: "E"
+12-09 08:06:07.452  1744  2194 W CorpusConfigHelper: android.util.MalformedJsonException: Use JsonReader.setLenient(true) to accept malformed JSON at line 123 column 2
+12-09 08:06:07.832  1744  2193 W CorpusConfigHelper: android.util.MalformedJsonException: Use JsonReader.setLenient(true) to accept malformed JSON at line 123 column 2
+12-09 08:06:07.924  1058  1058 E PhoneInterfaceManager: isVoNrEnabled: CommandException: com.android.internal.telephony.CommandException: REQUEST_NOT_SUPPORTED
+12-09 08:06:07.927  1058  1058 E PhoneInterfaceManager: isVoNrEnabled: CommandException: com.android.internal.telephony.CommandException: REQUEST_NOT_SUPPORTED
+12-09 08:06:08.048  1744  2193 W CorpusConfigHelper: android.util.MalformedJsonException: Use JsonReader.setLenient(true) to accept malformed JSON at line 123 column 2
+12-09 08:06:08.355  1744  2182 W CorpusConfigHelper: android.util.MalformedJsonException: Use JsonReader.setLenient(true) to accept malformed JSON at line 123 column 2
+12-09 08:06:08.553  1060  4313 E HardwareInfoFeatureProviderImpl: java.lang.NumberFormatException: For input string: "E"
+12-09 08:06:08.668  1060  4313 E SystemServiceRegistry: android.os.ServiceManager$ServiceNotFoundException: No service published for: ethernet
+12-09 08:06:09.194  1744  2195 W CorpusConfigHelper: android.util.MalformedJsonException: Use JsonReader.setLenient(true) to accept malformed JSON at line 123 column 2
+12-09 08:06:09.421  1744  2182 W CorpusConfigHelper: android.util.MalformedJsonException: Use JsonReader.setLenient(true) to accept malformed JSON at line 123 column 2
+12-09 08:06:09.639  1414  1491 W AsyncOperation: OperationException[Status{statusCode=Stale snapshot for com.google.android.gms.dtdi#com.google.android.gms(change count changed - expected 3  but was 1), resolution=null}]
+12-09 08:06:09.734  1744  2182 W CorpusConfigHelper: android.util.MalformedJsonException: Use JsonReader.setLenient(true) to accept malformed JSON at line 123 column 2
+12-09 08:06:10.126  4471  4621 E ctbc    : RuntimeException while executing runnable ctdz{cnpz@30a7f53} with executor MoreExecutors.directExecutor()
+12-09 08:06:10.126  4471  4621 E ctbc    : java.lang.NullPointerException: Attempt to read from field 'java.lang.String cayk.b' on a null object reference in method 'void ccdw.b(java.lang.Object)'
+12-09 08:06:10.126  4471  4621 E ctbc    : RuntimeException while executing runnable ctdz{cnpz@c483d89} with executor MoreExecutors.directExecutor()
+12-09 08:06:10.126  4471  4621 E ctbc    : java.lang.NullPointerException: Attempt to read from field 'java.lang.String cayk.b' on a null object reference in method 'void ccdw.b(java.lang.Object)'
+12-09 08:06:10.126  4471  4621 E ctbc    : RuntimeException while executing runnable ctdz{cnpz@533bdaf} with executor MoreExecutors.directExecutor()
+12-09 08:06:10.126  4471  4621 E ctbc    : java.lang.NullPointerException: Attempt to read from field 'java.lang.String cayk.b' on a null object reference in method 'void ccdw.b(java.lang.Object)'
+12-09 08:06:10.126  4471  4621 E ctbc    : RuntimeException while executing runnable ctdz{cnpz@cee2945} with executor MoreExecutors.directExecutor()
+12-09 08:06:10.126  4471  4621 E ctbc    : java.lang.NullPointerException: Attempt to read from field 'java.lang.String cayk.b' on a null object reference in method 'void ccdw.b(java.lang.Object)'
+12-09 08:06:10.126  4471  4621 E ctbc    : RuntimeException while executing runnable ctdz{cnpz@e0885cb} with executor MoreExecutors.directExecutor()
+12-09 08:06:10.126  4471  4621 E ctbc    : java.lang.NullPointerException: Attempt to read from field 'java.lang.String cayk.b' on a null object reference in method 'void ccdw.b(java.lang.Object)'
+12-09 08:06:10.126  4471  4621 E ctbc    : RuntimeException while executing runnable ctdz{cnpz@64d14c1} with executor MoreExecutors.directExecutor()
+12-09 08:06:10.126  4471  4621 E ctbc    : java.lang.NullPointerException: Attempt to read from field 'java.lang.String cayk.b' on a null object reference in method 'void ccdw.b(java.lang.Object)'
+12-09 08:06:10.126  4471  4621 E ctbc    : RuntimeException while executing runnable ctdz{cnpz@c17b3a7} with executor MoreExecutors.directExecutor()
+12-09 08:06:10.126  4471  4621 E ctbc    : java.lang.NullPointerException: Attempt to read from field 'java.lang.String cayk.b' on a null object reference in method 'void ccdw.b(java.lang.Object)'
+12-09 08:06:10.126  4471  4621 E ctbc    : RuntimeException while executing runnable ctdz{cnpz@9553bfd} with executor MoreExecutors.directExecutor()
+12-09 08:06:10.126  4471  4621 E ctbc    : java.lang.NullPointerException: Attempt to read from field 'java.lang.String cayk.b' on a null object reference in method 'void ccdw.b(java.lang.Object)'
+12-09 08:06:10.402  1414  1491 W AsyncOperation: OperationException[Status{statusCode=Stale snapshot for com.google.android.libraries.consentverifier#com.google.android.contacts(change count changed - expected 3  but was 2), resolution=null}]
+12-09 08:06:10.403  1414  4426 W AsyncOperation: OperationException[Status{statusCode=Stale snapshot for com.google.android.googlequicksearchbox(change count changed - expected 4  but was 3), resolution=null}]
+12-09 08:06:10.410  1414  1491 W AsyncOperation: OperationException[Status{statusCode=Stale snapshot for com.google.android.gms.personalsafety(change count changed - expected 1  but was 0), resolution=null}]
+12-09 08:06:10.657  1534  1534 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=com.sidtech366.sidkid fieldId=0 fieldName=null extras=null}, true)
+12-09 08:06:10.675  1010  1032 E SystemServiceRegistry: android.os.ServiceManager$ServiceNotFoundException: No service published for: ethernet
+12-09 08:06:10.712  1534  1534 I KeyboardDefManager: java.util.concurrent.CancellationException: Task was cancelled.
+12-09 08:06:10.739   523  1106 I WindowManager: finishDrawing of orientation change: Window{60624f0 u0 com.sidtech366.sidkid/com.sidtech366.sidkid.MainActivity} 142ms
+12-09 08:06:10.761  1744  2182 W CorpusConfigHelper: android.util.MalformedJsonException: Use JsonReader.setLenient(true) to accept malformed JSON at line 123 column 2
+12-09 08:06:10.772   523   543 V WindowManager:     info={id=9 t=CHANGE f=0x0 trk=0 r=[0@Point(0, 0)] c=[{WCT{RemoteToken{12db422 Task{43ac399 #8 type=standard I=com.sidtech366.sidkid/.MainActivity}}} m=CHANGE f=NONE p=WCT{RemoteToken{90ac8e2 DefaultTaskDisplayArea@8394843}} leash=Surface(name=Task=8)/@0xadfe496 sb=Rect(0, 0 - 640, 320) eb=Rect(0, 0 - 320, 640) d=0 r=1->0:0},{WCT{RemoteToken{90ac8e2 DefaultTaskDisplayArea@8394843}} m=CHANGE f=NONE p=WCT{RemoteToken{3989473 Display{#0 state=ON size=320x640 ROTATION_0}}} leash=Surface(name=DefaultTaskDisplayArea)/@0xe900002 sb=Rect(0, 0 - 640, 320) eb=Rect(0, 0 - 320, 640) d=0 r=1->0:-1},{WCT{RemoteToken{3989473 Display{#0 state=ON size=320x640 ROTATION_0}}} m=CHANGE f=IS_DISPLAY leash=Surface(name=WindowedMagnification:0:31)/@0x97d41fe sb=Rect(0, 0 - 640, 320) eb=Rect(0, 0 - 320, 640) d=0 r=1->0:-1}]}
+12-09 08:06:11.554  1600  4866 W ModernMediaScanner: Failed to visit /data/data/com.android.providers.downloads/cache/11042026-sms-denylist-metadata.txt: java.nio.file.NoSuchFileException: /data/data/com.android.providers.downloads/cache/11042026-sms-denylist-metadata.txt
+12-09 08:06:11.578  1600  4866 W ModernMediaScanner: Failed to visit /data/data/com.android.providers.downloads/cache/11042026-sms-denylist.txt: java.nio.file.NoSuchFileException: /data/data/com.android.providers.downloads/cache/11042026-sms-denylist.txt
+12-09 08:06:11.732  1744  2195 W CorpusConfigHelper: android.util.MalformedJsonException: Use JsonReader.setLenient(true) to accept malformed JSON at line 123 column 2
+12-09 08:06:12.184  1600  4866 W ModernMediaScanner: Failed to visit /data/data/com.android.providers.downloads/cache/08202014-metadata.txt: java.nio.file.NoSuchFileException: /data/data/com.android.providers.downloads/cache/08202014-metadata.txt
+12-09 08:06:12.236  1744  2193 W CorpusConfigHelper: android.util.MalformedJsonException: Use JsonReader.setLenient(true) to accept malformed JSON at line 123 column 2
+12-09 08:06:12.286  1600  4866 W ModernMediaScanner: Failed to visit /data/data/com.android.providers.downloads/cache/08202014-pins.txt: java.nio.file.NoSuchFileException: /data/data/com.android.providers.downloads/cache/08202014-pins.txt
+12-09 08:06:12.789  1060  5157 E HardwareInfoFeatureProviderImpl: java.lang.NumberFormatException: For input string: "E"
+12-09 08:06:12.838  1744  2193 W CorpusConfigHelper: android.util.MalformedJsonException: Use JsonReader.setLenient(true) to accept malformed JSON at line 123 column 2
+12-09 08:06:12.959  1744  2195 W CorpusConfigHelper: android.util.MalformedJsonException: Use JsonReader.setLenient(true) to accept malformed JSON at line 123 column 2
+12-09 08:06:13.170  1744  2194 W CorpusConfigHelper: android.util.MalformedJsonException: Use JsonReader.setLenient(true) to accept malformed JSON at line 123 column 2
+12-09 08:06:13.383  1744  2194 W CorpusConfigHelper: android.util.MalformedJsonException: Use JsonReader.setLenient(true) to accept malformed JSON at line 123 column 2
+12-09 08:06:13.399  1058  1058 E PhoneInterfaceManager: isVoNrEnabled: CommandException: com.android.internal.telephony.CommandException: REQUEST_NOT_SUPPORTED
+12-09 08:06:13.400  1058  1058 E PhoneInterfaceManager: isVoNrEnabled: CommandException: com.android.internal.telephony.CommandException: REQUEST_NOT_SUPPORTED
+12-09 08:06:13.512  1060  4312 E HardwareInfoFeatureProviderImpl: java.lang.NumberFormatException: For input string: "E"
+12-09 08:06:13.528  1471  5605 W PeoplePU: android.content.pm.PackageManager$NameNotFoundException: ComponentInfo{com.google.android.gms/com.google.android.gms.people.sync.focus.ContactsSyncAdapterService}
+12-09 08:06:13.528  1471  5605 W PeoplePU: java.lang.IllegalArgumentException: Unknown component: ComponentInfo{com.google.android.syncadapters.contacts/com.google.android.syncadapters.contacts.ContactsSyncAdapterService}
+12-09 08:06:13.528  1471  5605 W PeoplePU: 	at android.os.Parcel.createExceptionOrNull(Parcel.java:3061)
+12-09 08:06:13.528  1471  5605 W PeoplePU: 	at android.os.Parcel.createException(Parcel.java:3041)
+12-09 08:06:13.528  1471  5605 W PeoplePU: 	at android.os.Parcel.readException(Parcel.java:3024)
+12-09 08:06:13.528  1471  5605 W PeoplePU: 	at android.os.Parcel.readException(Parcel.java:2966)
+12-09 08:06:13.528  1471  5605 W PeoplePU: Caused by: android.os.RemoteException: Remote stack trace:
+12-09 08:06:13.531  1471  5605 W PeoplePU: java.lang.IllegalArgumentException: Unknown component: ComponentInfo{com.google.android.syncadapters.contacts/com.google.android.syncadapters.contacts.ContactsSyncAdapterService}
+12-09 08:06:13.531  1471  5605 W PeoplePU: 	at android.os.Parcel.createExceptionOrNull(Parcel.java:3061)
+12-09 08:06:13.531  1471  5605 W PeoplePU: 	at android.os.Parcel.createException(Parcel.java:3041)
+12-09 08:06:13.531  1471  5605 W PeoplePU: 	at android.os.Parcel.readException(Parcel.java:3024)
+12-09 08:06:13.531  1471  5605 W PeoplePU: 	at android.os.Parcel.readException(Parcel.java:2966)
+12-09 08:06:13.561  1600  4866 W ModernMediaScanner: Failed to visit /data/data/com.android.providers.downloads/cache/model.smfb.metadata: java.nio.file.NoSuchFileException: /data/data/com.android.providers.downloads/cache/model.smfb.metadata
+12-09 08:06:13.591  1471  5605 W PeoplePU: java.lang.IllegalArgumentException: Unknown component: ComponentInfo{com.google.android.syncadapters.contacts/com.google.android.syncadapters.contacts.ProxyGalProvider}
+12-09 08:06:13.591  1471  5605 W PeoplePU: 	at android.os.Parcel.createExceptionOrNull(Parcel.java:3061)
+12-09 08:06:13.591  1471  5605 W PeoplePU: 	at android.os.Parcel.createException(Parcel.java:3041)
+12-09 08:06:13.591  1471  5605 W PeoplePU: 	at android.os.Parcel.readException(Parcel.java:3024)
+12-09 08:06:13.591  1471  5605 W PeoplePU: 	at android.os.Parcel.readException(Parcel.java:2966)
+12-09 08:06:13.602  1600  4866 W ModernMediaScanner: Failed to visit /data/data/com.android.providers.downloads/cache/model.smfb: java.nio.file.NoSuchFileException: /data/data/com.android.providers.downloads/cache/model.smfb
+12-09 08:06:13.607  1060  4312 E SystemServiceRegistry: android.os.ServiceManager$ServiceNotFoundException: No service published for: ethernet
+12-09 08:06:13.698  1534  1534 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=com.sidtech366.sidkid fieldId=0 fieldName=null extras=null}, true)
+12-09 08:06:13.723  1010  1032 E SystemServiceRegistry: android.os.ServiceManager$ServiceNotFoundException: No service published for: ethernet
+12-09 08:06:13.812   523   598 I WindowManager: finishDrawing of orientation change: Window{60624f0 u0 com.sidtech366.sidkid/com.sidtech366.sidkid.MainActivity} 154ms
+12-09 08:06:13.814   523   543 V WindowManager:     info={id=10 t=CHANGE f=0x0 trk=0 r=[0@Point(0, 0)] c=[{WCT{RemoteToken{12db422 Task{43ac399 #8 type=standard I=com.sidtech366.sidkid/.MainActivity}}} m=CHANGE f=NONE p=WCT{RemoteToken{90ac8e2 DefaultTaskDisplayArea@8394843}} leash=Surface(name=Task=8)/@0xadfe496 sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 640, 320) d=0 r=0->1:0},{WCT{RemoteToken{90ac8e2 DefaultTaskDisplayArea@8394843}} m=CHANGE f=NONE p=WCT{RemoteToken{3989473 Display{#0 state=ON size=640x320 ROTATION_90}}} leash=Surface(name=DefaultTaskDisplayArea)/@0xe900002 sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 640, 320) d=0 r=0->1:-1},{WCT{RemoteToken{3989473 Display{#0 state=ON size=640x320 ROTATION_90}}} m=CHANGE f=IS_DISPLAY leash=Surface(name=WindowedMagnification:0:31)/@0x97d41fe sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 640, 320) d=0 r=0->1:-1}]}
+12-09 08:06:13.880  3358  3374 I dtech366.sidkid: Background young concurrent copying GC freed 72043(3215KB) AllocSpace objects, 6(312KB) LOS objects, 42% free, 5084KB/8903KB, paused 30us,21us total 156.503ms
+12-09 08:06:14.170  1600  1627 W ModernMediaScanner: Failed to visit /data/data/com.android.providers.downloads/cache/en.fb.metadata: java.nio.file.NoSuchFileException: /data/data/com.android.providers.downloads/cache/en.fb.metadata
+12-09 08:06:14.215  1600  1627 W ModernMediaScanner: Failed to visit /data/data/com.android.providers.downloads/cache/en.fb: java.nio.file.NoSuchFileException: /data/data/com.android.providers.downloads/cache/en.fb
+12-09 08:06:14.247   523   523 D BluetoothDeviceConfigChangeTracker: shouldRestartWhenPropertiesUpdated: INIT_gd_hal_snoop_logger_filtering='true',scan_timeout_millis='300000',location_denylist_name='',audio_policy_hf_enabled='true',INIT_gd_hal_snoop_logger_socket='true',location_denylist_advertising_data='⊈0016AAFE40/00FFFFFFF0,⊆0016AAFE/00FFFFFF,⊆00FF4C0002/00FFFFFFFF',le_audio_enabled_by_default='false',location_denylist_mac='',audio_policy_ag_enabled='true'
+12-09 08:06:14.617  1600  1627 W ModernMediaScanner: Failed to visit /data/data/com.android.providers.downloads/cache/en.model.metadata: java.nio.file.NoSuchFileException: /data/data/com.android.providers.downloads/cache/en.model.metadata
+12-09 08:06:14.623  1600  1627 W ModernMediaScanner: Failed to visit /data/data/com.android.providers.downloads/cache/en.model: java.nio.file.NoSuchFileException: /data/data/com.android.providers.downloads/cache/en.model
+12-09 08:06:15.494  3358  3358 E FrameTracker: force finish cuj, time out: J<IME_INSETS_ANIMATION::1@1@com.sidtech366.sidkid>
+12-09 08:06:15.821  3358  3945 D dtech366.sidkid: PlayerBase::PlayerBase()
+12-09 08:06:17.080  1060  2742 D SettingsSliceProvider: java.lang.IllegalStateException: Invalid Slices key from path: wifi_calling
+12-09 08:06:17.686   523   628 W InputDispatcher: Not sending touch gesture to 66572e3 ActivityRecordInputSink com.sidtech366.sidkid/.MainActivity because it has config NO_INPUT_CHANNEL
+12-09 08:06:17.989   523   543 V WindowManager:     info={id=11 t=TO_FRONT f=0x80 trk=0 r=[0@Point(0, 0)] c=[{WCT{RemoteToken{f7b6c70 Task{cea5dc2 #1 type=home}}} m=TO_FRONT f=SHOW_WALLPAPER|MOVE_TO_TOP leash=Surface(name=Task=1)/@0x6dccd13 sb=Rect(0, 0 - 640, 320) eb=Rect(0, 0 - 640, 320) d=0 endFixedRotation=0},{WCT{RemoteToken{12db422 Task{43ac399 #8 type=standard I=com.sidtech366.sidkid/.MainActivity}}} m=TO_BACK f=NONE leash=Surface(name=Task=8)/@0xadfe496 sb=Rect(0, 0 - 640, 320) eb=Rect(0, 0 - 640, 320) d=0},{null m=TO_FRONT f=IS_WALLPAPER leash=Surface(name=Surface(name=WallpaperWindowToken{e31828d token=android.os.Binder@6bc9724})/@0xdb94259 - rotation-leash)/@0x6f69e63 sb=Rect(0, 0 - 640, 320) eb=Rect(0, 0 - 320, 640) d=0 r=1->0:-1}]}
+12-09 08:06:18.189  1744  2277 W A       : DiscoverPrecheckException(precheckFailureReason=com.google.android.apps.search.googleapp.discover.w.a.c@b63c64)
+12-09 08:06:19.261  1010  1032 E SystemServiceRegistry: android.os.ServiceManager$ServiceNotFoundException: No service published for: ethernet
+12-09 08:06:19.269  1534  1534 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=com.sidtech366.sidkid fieldId=0 fieldName=null extras=null}, true)
+12-09 08:06:19.341   523  2977 I WindowManager: finishDrawing of orientation change: Window{60624f0 u0 com.sidtech366.sidkid/com.sidtech366.sidkid.MainActivity} 106ms
+12-09 08:06:19.356   523   543 V WindowManager:     info={id=12 t=CHANGE f=0x0 trk=0 r=[0@Point(0, 0)] c=[{WCT{RemoteToken{12db422 Task{43ac399 #8 type=standard I=com.sidtech366.sidkid/.MainActivity}}} m=CHANGE f=NONE p=WCT{RemoteToken{90ac8e2 DefaultTaskDisplayArea@8394843}} leash=Surface(name=Task=8)/@0xadfe496 sb=Rect(0, 0 - 640, 320) eb=Rect(0, 0 - 320, 640) d=0 r=1->0:0},{WCT{RemoteToken{90ac8e2 DefaultTaskDisplayArea@8394843}} m=CHANGE f=NONE p=WCT{RemoteToken{3989473 Display{#0 state=ON size=320x640 ROTATION_0}}} leash=Surface(name=DefaultTaskDisplayArea)/@0xe900002 sb=Rect(0, 0 - 640, 320) eb=Rect(0, 0 - 320, 640) d=0 r=1->0:-1},{WCT{RemoteToken{3989473 Display{#0 state=ON size=320x640 ROTATION_0}}} m=CHANGE f=IS_DISPLAY leash=Surface(name=WindowedMagnification:0:31)/@0x97d41fe sb=Rect(0, 0 - 640, 320) eb=Rect(0, 0 - 320, 640) d=0 r=1->0:-1}]}
+12-09 08:06:20.951  3358  3358 E FrameTracker: force finish cuj, time out: J<IME_INSETS_ANIMATION::0@1@com.sidtech366.sidkid>
+12-09 08:06:21.888  1414  1491 W Conscrypt: Could not set socket write timeout: java.net.SocketException: Socket closed
+12-09 08:06:21.901  1414  1491 W Conscrypt: Could not set socket write timeout: java.net.SocketException: Socket closed
+12-09 08:06:21.956  1414  1491 W GLSUser : [AppCertManager] Exception while requesting key: 
+12-09 08:06:21.956  1414  1491 W GLSUser : java.io.IOException: Invalid device key response.
+12-09 08:06:22.391  1534  1534 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=com.sidtech366.sidkid fieldId=0 fieldName=null extras=null}, true)
+12-09 08:06:22.408  1010  1032 E SystemServiceRegistry: android.os.ServiceManager$ServiceNotFoundException: No service published for: ethernet
+12-09 08:06:22.533   523  2243 I WindowManager: finishDrawing of orientation change: Window{60624f0 u0 com.sidtech366.sidkid/com.sidtech366.sidkid.MainActivity} 156ms
+12-09 08:06:22.537   523   543 V WindowManager:     info={id=13 t=CHANGE f=0x0 trk=0 r=[0@Point(0, 0)] c=[{WCT{RemoteToken{12db422 Task{43ac399 #8 type=standard I=com.sidtech366.sidkid/.MainActivity}}} m=CHANGE f=NONE p=WCT{RemoteToken{90ac8e2 DefaultTaskDisplayArea@8394843}} leash=Surface(name=Task=8)/@0xadfe496 sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 640, 320) d=0 r=0->1:0},{WCT{RemoteToken{90ac8e2 DefaultTaskDisplayArea@8394843}} m=CHANGE f=NONE p=WCT{RemoteToken{3989473 Display{#0 state=ON size=640x320 ROTATION_90}}} leash=Surface(name=DefaultTaskDisplayArea)/@0xe900002 sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 640, 320) d=0 r=0->1:-1},{WCT{RemoteToken{3989473 Display{#0 state=ON size=640x320 ROTATION_90}}} m=CHANGE f=IS_DISPLAY leash=Surface(name=WindowedMagnification:0:31)/@0x97d41fe sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 640, 320) d=0 r=0->1:-1}]}
+12-09 08:06:23.552  4471  4579 E ctbc    : RuntimeException while executing runnable ctdz{cnpz@ebc4ef0} with executor MoreExecutors.directExecutor()
+12-09 08:06:23.552  4471  4579 E ctbc    : java.lang.NullPointerException: Attempt to read from field 'java.lang.String cayk.b' on a null object reference in method 'void ccdw.b(java.lang.Object)'
+12-09 08:06:23.552  4471  4579 E ctbc    : RuntimeException while executing runnable ctdz{cnpz@a74d6ee} with executor MoreExecutors.directExecutor()
+12-09 08:06:23.552  4471  4579 E ctbc    : java.lang.NullPointerException: Attempt to read from field 'java.lang.String cayk.b' on a null object reference in method 'void ccdw.b(java.lang.Object)'
+12-09 08:06:23.552  4471  4579 E ctbc    : RuntimeException while executing runnable ctdz{cnpz@5af6a1c} with executor MoreExecutors.directExecutor()
+12-09 08:06:23.552  4471  4579 E ctbc    : java.lang.NullPointerException: Attempt to read from field 'java.lang.String cayk.b' on a null object reference in method 'void ccdw.b(java.lang.Object)'
+12-09 08:06:23.553  4471  4579 E ctbc    : RuntimeException while executing runnable ctdz{cnpz@c5b73fa} with executor MoreExecutors.directExecutor()
+12-09 08:06:23.553  4471  4579 E ctbc    : java.lang.NullPointerException: Attempt to read from field 'java.lang.String cayk.b' on a null object reference in method 'void ccdw.b(java.lang.Object)'
+12-09 08:06:23.553  4471  4579 E ctbc    : RuntimeException while executing runnable ctdz{cnpz@1570c08} with executor MoreExecutors.directExecutor()
+12-09 08:06:23.553  4471  4579 E ctbc    : java.lang.NullPointerException: Attempt to read from field 'java.lang.String cayk.b' on a null object reference in method 'void ccdw.b(java.lang.Object)'
+12-09 08:06:23.553  4471  4579 E ctbc    : RuntimeException while executing runnable ctdz{cnpz@adcd5c6} with executor MoreExecutors.directExecutor()
+12-09 08:06:23.553  4471  4579 E ctbc    : java.lang.NullPointerException: Attempt to read from field 'java.lang.String cayk.b' on a null object reference in method 'void ccdw.b(java.lang.Object)'
+12-09 08:06:23.553  4471  4579 E ctbc    : RuntimeException while executing runnable ctdz{cnpz@454e0b4} with executor MoreExecutors.directExecutor()
+12-09 08:06:23.553  4471  4579 E ctbc    : java.lang.NullPointerException: Attempt to read from field 'java.lang.String cayk.b' on a null object reference in method 'void ccdw.b(java.lang.Object)'
+12-09 08:06:24.097  3358  3358 E FrameTracker: force finish cuj, time out: J<IME_INSETS_ANIMATION::1@1@com.sidtech366.sidkid>
+12-09 08:06:26.245  1744  2271 E cr_CronetUrlRequestContext: Exception in upload method
