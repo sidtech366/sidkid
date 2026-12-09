@@ -1,13 +1,11 @@
 {
- "latest_version_code": 2,
- "latest_version_name": "1.1.0",
+ "latest_version_code": 3,
+ "latest_version_name": "1.2.0",
  "force_update": false,
  "apk_url": "https://github.com/sidtech366/sidkid/releases/latest/download/sidkid.apk",
  "changelog": [
-  "हर विषय के अध्याय-वार ढेर सारे पाठ और क्विज़",
-  "नए खेल: लूडो, साँप-सीढ़ी, X-O, मेमोरी, गणित रेस, पज़ल, गुब्बारा",
-  "ऐप का साइज़ छोटा",
-  "नाम: SidKid"
+  "हर अध्याय में 📖 पढ़ो नोट्स और 📚 विस्तार से पढ़ो (बोलकर सुनने की सुविधा)",
+  "पुराने वर्ज़न में नए नोट्स खाली दिख सकते हैं, इसलिए ऐप अपडेट कर लें"
  ],
  "apk_url_armv7": "https://github.com/sidtech366/sidkid/releases/latest/download/sidkid-armv7.apk",
  "apk_url_x86_64": "https://github.com/sidtech366/sidkid/releases/latest/download/sidkid-x86_64.apk"

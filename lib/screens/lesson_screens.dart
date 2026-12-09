@@ -6,6 +6,7 @@ import '../services/ads_service.dart';
 import '../services/content_service.dart';
 import '../services/speaker.dart';
 import '../utils.dart';
+import 'read_lesson.dart';
 
 Future<void> openLesson(
   BuildContext context,
@@ -17,6 +18,8 @@ Future<void> openLesson(
   Widget page;
   if (type == 'quiz') {
     page = QuizLesson(lesson: lesson, lessonKey: key, color: color);
+  } else if (type == 'read') {
+    page = ReadLesson(lesson: lesson, lessonKey: key, color: color);
   } else if (type == 'activity') {
     page = ActivityLesson(lesson: lesson, lessonKey: key, color: color);
   } else {

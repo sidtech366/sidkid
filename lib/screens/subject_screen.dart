@@ -221,6 +221,7 @@ class _LessonListViewState extends State<LessonListView> {
     'cards': '👀 देखो और सुनो',
     'quiz': '🎯 खेलो और जीतो',
     'activity': '🤸 करके सीखो',
+    'read': '📚 विस्तार से पढ़ो',
   };
 
   @override
