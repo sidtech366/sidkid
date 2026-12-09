@@ -1,0 +1,164 @@
+{
+ "note": "नया गेम जोड़ने के लिए किसी section की games list में एक entry जोड़ें: url (गेम का लिंक) या iframe (पूरा <iframe ...> कोड)। ऐप अपडेट की ज़रूरत नहीं।",
+ "sections": [
+  {
+   "title": "🎮 मज़ेदार ऑनलाइन खेल",
+   "games": [
+    {
+     "title": "डायनासोर दौड़",
+     "emoji": "🦖",
+     "color": "#546E7A",
+     "sub": "टैप करके कूदो",
+     "url": "https://wayou.github.io/t-rex-runner/",
+     "landscape": true
+    }
+   ]
+  },
+  {
+   "title": "🔢 गणित (PhET)",
+   "games": [
+    {
+     "title": "गिनती का खेल",
+     "emoji": "🔢",
+     "color": "#42A5F5",
+     "sub": "नर्सरी-कक्षा 1",
+     "url": "https://phet.colorado.edu/sims/html/number-play/latest/number-play_all.html?locale=hi",
+     "landscape": true
+    },
+    {
+     "title": "संख्या तुलना",
+     "emoji": "⚖️",
+     "color": "#26A69A",
+     "sub": "कक्षा 1",
+     "url": "https://phet.colorado.edu/sims/html/number-compare/latest/number-compare_all.html?locale=hi",
+     "landscape": true
+    },
+    {
+     "title": "दस बनाओ",
+     "emoji": "🔟",
+     "color": "#FF7043",
+     "sub": "कक्षा 1-2",
+     "url": "https://phet.colorado.edu/sims/html/make-a-ten/latest/make-a-ten_all.html?locale=hi",
+     "landscape": true
+    },
+    {
+     "title": "गुणा-भाग खेल",
+     "emoji": "✖️",
+     "color": "#AB47BC",
+     "sub": "कक्षा 2-4",
+     "url": "https://phet.colorado.edu/sims/html/arithmetic/latest/arithmetic_all.html?locale=hi",
+     "landscape": true
+    },
+    {
+     "title": "क्षेत्रफल बनाओ",
+     "emoji": "🟩",
+     "color": "#66BB6A",
+     "sub": "कक्षा 3-5",
+     "url": "https://phet.colorado.edu/sims/html/area-builder/latest/area-builder_all.html?locale=hi",
+     "landscape": true
+    },
+    {
+     "title": "भिन्न सीखो",
+     "emoji": "🍕",
+     "color": "#FFA726",
+     "sub": "कक्षा 3-4",
+     "url": "https://phet.colorado.edu/sims/html/fractions-intro/latest/fractions-intro_all.html?locale=hi",
+     "landscape": true
+    },
+    {
+     "title": "भिन्न बनाओ",
+     "emoji": "🧩",
+     "color": "#EC407A",
+     "sub": "कक्षा 4-5",
+     "url": "https://phet.colorado.edu/sims/html/build-a-fraction/latest/build-a-fraction_all.html?locale=hi",
+     "landscape": true
+    },
+    {
+     "title": "औसत: बाँटो",
+     "emoji": "🍫",
+     "color": "#8D6E63",
+     "sub": "कक्षा 5",
+     "url": "https://phet.colorado.edu/sims/html/mean-share-and-balance/latest/mean-share-and-balance_all.html?locale=hi",
+     "landscape": true
+    },
+    {
+     "title": "तराज़ू बराबर करो",
+     "emoji": "⚖️",
+     "color": "#5C6BC0",
+     "sub": "कक्षा 4-5",
+     "url": "https://phet.colorado.edu/sims/html/equality-explorer-basics/latest/equality-explorer-basics_all.html?locale=hi",
+     "landscape": true
+    }
+   ]
+  },
+  {
+   "title": "🔬 विज्ञान (PhET)",
+   "games": [
+    {
+     "title": "ठोस-द्रव-गैस",
+     "emoji": "🧊",
+     "color": "#29B6F6",
+     "sub": "कक्षा 3-5",
+     "url": "https://phet.colorado.edu/sims/html/states-of-matter-basics/latest/states-of-matter-basics_all.html?locale=hi",
+     "landscape": true
+    },
+    {
+     "title": "गुब्बारा और बिजली",
+     "emoji": "🎈",
+     "color": "#EF5350",
+     "sub": "कक्षा 4-5",
+     "url": "https://phet.colorado.edu/sims/html/balloons-and-static-electricity/latest/balloons-and-static-electricity_all.html?locale=hi",
+     "landscape": true
+    },
+    {
+     "title": "करंट वाला जॉन",
+     "emoji": "⚡",
+     "color": "#FFCA28",
+     "sub": "कक्षा 4-5",
+     "url": "https://phet.colorado.edu/sims/html/john-travoltage/latest/john-travoltage_all.html?locale=hi",
+     "landscape": true
+    },
+    {
+     "title": "घर्षण",
+     "emoji": "🔥",
+     "color": "#FF7043",
+     "sub": "कक्षा 4-5",
+     "url": "https://phet.colorado.edu/sims/html/friction/latest/friction_all.html?locale=hi",
+     "landscape": true
+    },
+    {
+     "title": "स्केट पार्क ऊर्जा",
+     "emoji": "🛹",
+     "color": "#7E57C2",
+     "sub": "कक्षा 5",
+     "url": "https://phet.colorado.edu/sims/html/energy-skate-park-basics/latest/energy-skate-park-basics_all.html?locale=hi",
+     "landscape": true
+    },
+    {
+     "title": "सी-सॉ संतुलन",
+     "emoji": "⚖️",
+     "color": "#26A69A",
+     "sub": "कक्षा 5",
+     "url": "https://phet.colorado.edu/sims/html/balancing-act/latest/balancing-act_all.html?locale=hi",
+     "landscape": true
+    },
+    {
+     "title": "पृथ्वी-चाँद की कक्षा",
+     "emoji": "🌍",
+     "color": "#3949AB",
+     "sub": "कक्षा 5",
+     "url": "https://phet.colorado.edu/sims/html/gravity-and-orbits/latest/gravity-and-orbits_all.html?locale=hi",
+     "landscape": true
+    },
+    {
+     "title": "रंगों का जादू",
+     "emoji": "🌈",
+     "color": "#EC407A",
+     "sub": "कक्षा 3-5",
+     "url": "https://phet.colorado.edu/sims/html/color-vision/latest/color-vision_all.html?locale=hi",
+     "landscape": true
+    }
+   ]
+  }
+ ]
+}

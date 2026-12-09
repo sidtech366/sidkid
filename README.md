@@ -48,3 +48,11 @@ Settings → Secrets and variables → Actions में ये 2 secrets डा
 ## 🌐 डाउनलोड लिंक
 - वेबपेज: https://sidtech366.github.io/sidkid/
 - सीधा APK: https://github.com/sidtech366/sidkid/releases/latest/download/sidkid.apk
+
+## 🌐 ऑनलाइन (iframe) गेम जोड़ना
+`docs/webgames.json` खोलें और किसी section की `games` लिस्ट में यह जोड़ें:
+```json
+{"title":"गेम का नाम","emoji":"🎮","color":"#42A5F5","sub":"छोटी लाइन","url":"https://गेम-का-लिंक","landscape":true}
+```
+`url` की जगह `"iframe":"<iframe src=...></iframe>"` भी डाल सकते हैं। सेव करते ही गेम ऐप में दिखने लगेगा, ऐप अपडेट की ज़रूरत नहीं।
+ध्यान दें: सिर्फ़ वही गेम डालें जिनकी साइट embed करने की अनुमति देती हो। गेम की साइट से बाहर के लिंक ऐप में नहीं खुलते।

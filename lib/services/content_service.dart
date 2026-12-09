@@ -74,6 +74,12 @@ class ContentService {
     return null;
   }
 
+  /// हमेशा ताज़ा (जैसे ऑनलाइन गेम लिस्ट), नेट न हो तो पुरानी सेव कॉपी
+  Future<Map<String, dynamic>?> loadFresh(String path) async {
+    final net = await _network(path, 't=${DateTime.now().millisecondsSinceEpoch ~/ 600000}');
+    return net ?? _cached(path);
+  }
+
   Map<String, dynamic>? _cached(String path) {
     final str = _prefs?.getString('c_$path');
     if (str == null) return null;

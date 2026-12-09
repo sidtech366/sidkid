@@ -23,6 +23,7 @@ import 'snakes.dart';
 import 'spell.dart';
 import 'sudoku4.dart';
 import 'tictactoe.dart';
+import 'web_game.dart';
 import 'whack.dart';
 
 /// खेल खत्म → शाबाशी dialog, फिर (कभी-कभी) ऐड
@@ -102,6 +103,7 @@ class GamesTab extends StatelessWidget {
     return ListView(
       padding: const EdgeInsets.fromLTRB(16, 8, 16, 24),
       children: [
+        const OnlineGamesSection(),
         for (final (title, games) in sections) ...[
           Padding(
             padding: const EdgeInsets.only(top: 14, bottom: 10, left: 4),
